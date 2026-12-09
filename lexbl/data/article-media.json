@@ -14,12 +14,12 @@
       "Deliverables",
       "Cost & risk"
     ],
-    "photo": "facility-03",
-    "featured": "learning-together",
+    "photo": "stock-agreement",
+    "featured": "stock-review",
     "stock": null,
     "context": [
       {
-        "asset": "facility-03",
+        "asset": "stock-agreement",
         "after": 4
       },
       {
@@ -45,16 +45,16 @@
       "Site",
       "Readiness"
     ],
-    "photo": "facility-03",
+    "photo": "stock-review",
     "featured": "learning-together",
     "stock": null,
     "context": [
       {
-        "asset": "facility-03",
+        "asset": "stock-review",
         "after": 4
       },
       {
-        "asset": "facility-04",
+        "asset": "facility-03",
         "after": 8
       }
     ],
@@ -76,16 +76,16 @@
       "Quality",
       "Exit"
     ],
-    "photo": "facility-03",
-    "featured": "",
+    "photo": "stock-records",
+    "featured": "stock-agreement",
     "stock": null,
     "context": [
       {
-        "asset": "facility-03",
+        "asset": "stock-records",
         "after": 4
       },
       {
-        "asset": "faculty",
+        "asset": "stock-review",
         "after": 8
       }
     ],
@@ -107,16 +107,16 @@
       "Opex",
       "Reserves"
     ],
-    "photo": "facility-01",
-    "featured": "",
+    "photo": "stock-costs",
+    "featured": "stock-budget",
     "stock": null,
     "context": [
       {
-        "asset": "facility-01",
+        "asset": "stock-costs",
         "after": 4
       },
       {
-        "asset": "facility-07",
+        "asset": "stock-capital",
         "after": 8
       }
     ],
@@ -147,7 +147,7 @@
         "after": 4
       },
       {
-        "asset": "technology-03",
+        "asset": "stock-budget",
         "after": 8
       }
     ],
@@ -170,7 +170,7 @@
       "Cost"
     ],
     "photo": "transport",
-    "featured": "campus-wagholi",
+    "featured": "stock-site",
     "stock": null,
     "context": [
       {
@@ -209,7 +209,7 @@
         "after": 4
       },
       {
-        "asset": "experiential-01",
+        "asset": "stock-capital",
         "after": 8
       }
     ],
@@ -231,16 +231,16 @@
       "Evidence",
       "Status"
     ],
-    "photo": "facility-06",
-    "featured": "",
+    "photo": "stock-review",
+    "featured": "stock-records",
     "stock": null,
     "context": [
       {
-        "asset": "facility-06",
+        "asset": "stock-review",
         "after": 4
       },
       {
-        "asset": "facility-03",
+        "asset": "facility-06",
         "after": 8
       }
     ],
@@ -262,16 +262,16 @@
       "Property",
       "Accountability"
     ],
-    "photo": "training-02",
+    "photo": "stock-agreement",
     "featured": "faculty",
     "stock": null,
     "context": [
       {
-        "asset": "training-02",
+        "asset": "stock-agreement",
         "after": 4
       },
       {
-        "asset": "facility-03",
+        "asset": "training-02",
         "after": 8
       }
     ],
@@ -293,16 +293,16 @@
       "Staff",
       "Systems"
     ],
-    "photo": "facility-02",
+    "photo": "stock-survey",
     "featured": "campus-kalyani",
     "stock": null,
     "context": [
       {
-        "asset": "facility-02",
+        "asset": "stock-survey",
         "after": 4
       },
       {
-        "asset": "facility-03",
+        "asset": "facility-02",
         "after": 8
       }
     ],
@@ -448,16 +448,16 @@
       "Operational",
       "Governance"
     ],
-    "photo": "cbse-training",
+    "photo": "stock-records",
     "featured": "faculty",
     "stock": null,
     "context": [
       {
-        "asset": "cbse-training",
+        "asset": "stock-records",
         "after": 4
       },
       {
-        "asset": "research-02",
+        "asset": "cbse-training",
         "after": 8
       }
     ],
@@ -510,16 +510,16 @@
       "Infrastructure",
       "Governance"
     ],
-    "photo": "transport",
-    "featured": "campus-kalyani",
+    "photo": "stock-capital",
+    "featured": "stock-development",
     "stock": null,
     "context": [
       {
-        "asset": "transport",
+        "asset": "stock-capital",
         "after": 4
       },
       {
-        "asset": "facility-04",
+        "asset": "transport",
         "after": 8
       }
     ],
@@ -541,16 +541,16 @@
       "Access",
       "Approvals"
     ],
-    "photo": "facility-04",
-    "featured": "campus-wagholi",
+    "photo": "stock-site",
+    "featured": "stock-survey",
     "stock": null,
     "context": [
       {
-        "asset": "facility-04",
+        "asset": "stock-site",
         "after": 4
       },
       {
-        "asset": "transport",
+        "asset": "stock-development",
         "after": 8
       }
     ],
@@ -572,16 +572,16 @@
       "Operations",
       "Brand charges"
     ],
-    "photo": "facility-07",
-    "featured": "",
+    "photo": "stock-budget",
+    "featured": "stock-capital",
     "stock": null,
     "context": [
       {
-        "asset": "facility-07",
+        "asset": "stock-budget",
         "after": 4
       },
       {
-        "asset": "facility-01",
+        "asset": "stock-costs",
         "after": 8
       }
     ],
@@ -603,12 +603,12 @@
       "Authority",
       "Resources"
     ],
-    "photo": "school-community",
+    "photo": "stock-site",
     "featured": "campus-hadapsar",
     "stock": null,
     "context": [
       {
-        "asset": "school-community",
+        "asset": "stock-site",
         "after": 4
       },
       {
@@ -696,16 +696,16 @@
       "Costs",
       "Approvals"
     ],
-    "photo": "training-02",
+    "photo": "stock-review",
     "featured": "campus-kalyani",
     "stock": null,
     "context": [
       {
-        "asset": "training-02",
+        "asset": "stock-review",
         "after": 4
       },
       {
-        "asset": "facility-02",
+        "asset": "training-02",
         "after": 8
       }
     ],
