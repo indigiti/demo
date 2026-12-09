@@ -19,7 +19,7 @@
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.0.0",
     "@radix-ui/react-slot": "^1.2.0",
-    "sharp": "0.34.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "typescript": "^5.9.0",
