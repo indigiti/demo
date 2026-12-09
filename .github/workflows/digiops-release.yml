@@ -2,6 +2,8 @@ name: Demo DigiOps release
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,7 +13,7 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Bundle pinned Astronomy Engine for local browser calculations
@@ -81,6 +83,48 @@ jobs:
           assert(Number.isFinite(A.Ecliptic(A.GeoVector(A.Body.Mars,r.date,true)).elon));
           assert(A.SearchMoonPhase(0,d,31));
           JS
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and verify LexBL for nested staging
+        working-directory: lexbl
+        env:
+          NEXT_PUBLIC_BASE_PATH: /demo/lexbl
+          NEXT_PUBLIC_SITE_ORIGIN: https://stage.digiti.in
+          NEXT_PUBLIC_INDEXABLE: 'false'
+          NEXT_PUBLIC_ENQUIRIES_ENABLED: 'false'
+          NEXT_PUBLIC_ASSESSMENT_ENABLED: 'false'
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+          npm run typecheck
+          npm run verify
+          php -l server/api/enquiry.php
+      - name: Include LexBL in the shared DigiOps release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e release/public/lexbl
+          mkdir -p release/public/lexbl
+          cp -a lexbl/out/. release/public/lexbl/
+          test -s release/public/lexbl/index.html
+          test -s release/public/lexbl/apply/index.html
+          test -s release/public/lexbl/readiness/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          p = Path('release/RELEASE.json')
+          m = json.loads(p.read_text())
+          m['version'] = '0.4-staging'
+          m['applications'] = ['daily-horoscope', 'lexbl']
+          p.write_text(json.dumps(m, indent=2) + '\n')
+          root = Path('release/public')
+          assert not (root / 'lexbl' / 'api').exists()
+          assert not (root / 'lexbl' / 'private-data').exists()
+          assert not (root / 'lexbl' / '.env').exists()
+          with (root / 'STAGING_ONLY.txt').open('a') as f:
+              f.write('LexBL concept preview: static frontend, fictional local project briefs only; PHP intake and FastAPI service not deployed.\n')
+          PY
       - name: Verify HTTP entrypoints under deployment prefix
         shell: bash
         run: |
@@ -104,6 +148,22 @@ jobs:
           cmp release/public/astronomy.browser.min.js /tmp/demo-astro-check.js
           node --check release/public/sw.js
           python3 -m json.tool release/public/manifest.webmanifest >/dev/null
+          python3 - <<'PY'
+          import json, urllib.request
+          from pathlib import Path
+          pages = json.loads(Path('lexbl/data/content.json').read_text())
+          for route in ['', 'apply/', 'readiness/'] + [p['slug']+'/' for p in pages]:
+              url = 'http://127.0.0.1:8765/demo/lexbl/'+route
+              with urllib.request.urlopen(url) as response:
+                  html = response.read().decode()
+                  assert response.status == 200 and '<h1' in html, url
+                  assert 'noindex' in html, url
+          assets = list(Path('release/public/lexbl/_next/static').rglob('*.js'))
+          assert assets, 'Missing Next.js assets'
+          asset = assets[0].relative_to('release/public').as_posix()
+          with urllib.request.urlopen('http://127.0.0.1:8765/demo/'+asset) as response:
+              assert response.status == 200 and response.read(), asset
+          PY
       - name: Browser smoke test on desktop and mobile
         run: |
           set -euo pipefail
