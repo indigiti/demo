@@ -1,5 +1,5 @@
 import unittest
-from main import Assessment, assess
+from main import Assessment, assess, TopicQuery, guide
 from pydantic import ValidationError
 class AssessmentTests(unittest.TestCase):
     def test_gaps(self):
@@ -8,6 +8,9 @@ class AssessmentTests(unittest.TestCase):
         self.assertEqual(len(result["gaps"]), 3)
     def test_complete(self):
         self.assertEqual(assess(Assessment(checks=[True]*6))["gaps"], [])
+    def test_guide(self):
+        self.assertEqual(guide(TopicQuery(topic="land"))["route"],"landowner-partnerships")
+        self.assertEqual(guide(TopicQuery(topic="unknown"))["route"],"knowledge")
     def test_invalid(self):
         with self.assertRaises(ValidationError):
             Assessment(checks=[True])

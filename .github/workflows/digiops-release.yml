@@ -100,6 +100,8 @@ jobs:
           npm run typecheck
           npm run verify
           php -l server/api/enquiry.php
+          php -l server/api/lifecycle.php
+          python3 scripts/test-lifecycle.py
       - name: Include LexBL in the shared DigiOps release
         shell: bash
         run: |
@@ -115,7 +117,7 @@ jobs:
           import json
           p = Path('release/RELEASE.json')
           m = json.loads(p.read_text())
-          m['version'] = '0.4-staging'
+          m['version'] = '0.5-staging'
           m['applications'] = ['daily-horoscope', 'lexbl']
           p.write_text(json.dumps(m, indent=2) + '\n')
           root = Path('release/public')
@@ -152,7 +154,7 @@ jobs:
           import json, urllib.request
           from pathlib import Path
           pages = json.loads(Path('lexbl/data/content.json').read_text())
-          for route in ['', 'apply/', 'readiness/'] + [p['slug']+'/' for p in pages]:
+          for route in ['', 'apply/', 'readiness/', 'feasibility/', 'brochure/', 'campus-visit/', 'confidential-discussion/', 'workspace/'] + [p['slug']+'/' for p in pages]:
               url = 'http://127.0.0.1:8765/demo/lexbl/'+route
               with urllib.request.urlopen(url) as response:
                   html = response.read().decode()
