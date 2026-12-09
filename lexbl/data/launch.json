@@ -14,5 +14,6 @@
   "officialPhone": "",
   "brochurePath": "",
   "ga4MeasurementId": "",
-  "productionReleaseApproved": false
+  "productionReleaseApproved": false,
+  "approvedPublicPath": ""
 }
