@@ -102,6 +102,11 @@ jobs:
           php -l server/api/enquiry.php
           php -l server/api/lifecycle.php
           python3 scripts/test-lifecycle.py
+          php -l server/lib/lead-store.php
+          php -l server/api/live-enquiry.php
+          php -l server/api/staff-leads.php
+          node --check server/staff/staff.js
+          python3 scripts/test-live-intake.py
       - name: Include LexBL in the shared DigiOps release
         shell: bash
         run: |

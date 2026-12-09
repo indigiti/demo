@@ -29,7 +29,9 @@ jobs:
       - run: npm run verify
       - run: npm audit --omit=dev --audit-level=high
       - run: php -l server/api/enquiry.php && php -l server/api/lifecycle.php
+      - run: php -l server/lib/lead-store.php && php -l server/api/live-enquiry.php && php -l server/api/staff-leads.php && node --check server/staff/staff.js
       - run: python3 scripts/test-lifecycle.py
+      - run: python3 scripts/test-live-intake.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
