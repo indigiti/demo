@@ -28,7 +28,8 @@ jobs:
       - run: npm run typecheck
       - run: npm run verify
       - run: npm audit --omit=dev --audit-level=high
-      - run: php -l server/api/enquiry.php
+      - run: php -l server/api/enquiry.php && php -l server/api/lifecycle.php
+      - run: python3 scripts/test-lifecycle.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
