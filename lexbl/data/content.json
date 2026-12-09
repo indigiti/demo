@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "about",
+    "title": "About the proposed Lexicon partnership",
+    "description": "Understand the proposed institutional partnership and its relationship to The Lexicon Schools.",
+    "sections": [
+      [
+        "Institutional purpose",
+        "The concept explores how eligible institutions could establish or transform schools through an authorised brand licensing arrangement."
+      ],
+      [
+        "Brand governance",
+        "The programme scope, approved brand assets and quality commitments must be confirmed by the authorised licensor. Existing Lexicon campuses are not represented as licensed partner schools."
+      ]
+    ]
+  },
+  {
+    "slug": "partnership-models",
+    "title": "K–12 school brand licensing models",
+    "description": "Explore greenfield schools, existing-school transformation and institutional alliances.",
+    "sections": [
+      [
+        "Greenfield school",
+        "Evaluate a new campus, eligible governing entity, funding, location and educational plan."
+      ],
+      [
+        "Existing-school transformation",
+        "Review current approvals, infrastructure, governance and operational readiness before any brand transition."
+      ],
+      [
+        "Institutional alliance",
+        "Explore a tailored model with an eligible educational institution, subject to due diligence and agreement."
+      ]
+    ]
+  },
+  {
+    "slug": "academic-framework",
+    "title": "Academic framework and quality standards",
+    "description": "Proposed academic, teacher development and school quality evaluation areas.",
+    "sections": [
+      [
+        "Academic planning",
+        "Discuss curriculum, learning outcomes and age-appropriate educational practices. The applicable board and approvals must be established separately."
+      ],
+      [
+        "Quality review",
+        "Proposed evaluation areas include school leadership, teacher development, child safety and continuous improvement. Actual obligations require an approved agreement."
+      ]
+    ]
+  },
+  {
+    "slug": "infrastructure",
+    "title": "School infrastructure and campus readiness",
+    "description": "Planning considerations for a K–12 school campus in India.",
+    "sections": [
+      [
+        "Campus planning",
+        "Review land use, classrooms, accessibility, laboratories, sports, sanitation and transport arrangements."
+      ],
+      [
+        "Compliance",
+        "Land, safety and infrastructure requirements depend on the location, school category and applicable board. Obtain current local requirements before committing funds."
+      ]
+    ]
+  },
+  {
+    "slug": "eligibility",
+    "title": "School promoter eligibility",
+    "description": "Understand proposed eligibility and initial due diligence for a school partnership.",
+    "sections": [
+      [
+        "Governing entity",
+        "Identify the eligible trust, society, Section 8 company or other legally permitted structure, subject to the applicable rules."
+      ],
+      [
+        "Readiness",
+        "Prepare a location concept, financing plan, governance arrangements and compliance pathway. A completed checklist does not constitute eligibility or approval."
+      ]
+    ]
+  },
+  {
+    "slug": "process",
+    "title": "School partnership process",
+    "description": "A proposed pathway from institutional discussion to ongoing quality governance.",
+    "sections": [
+      [
+        "Initial evaluation",
+        "Discuss location, promoter experience and project readiness before feasibility review."
+      ],
+      [
+        "Due diligence and agreement",
+        "Review legal, financial and operational evidence. Written approval is required before brand use."
+      ],
+      [
+        "Launch and governance",
+        "Agree implementation milestones, compliance checks, audit responsibilities and renewal terms."
+      ]
+    ]
+  },
+  {
+    "slug": "investment",
+    "title": "School investment and feasibility",
+    "description": "Understand cost categories and financial planning for a school project.",
+    "sections": [
+      [
+        "Cost categories",
+        "Evaluate land, construction, equipment, staffing, working capital, financing and regulatory costs."
+      ],
+      [
+        "Commercial terms",
+        "No approved licensing prices, returns or exclusive territory commitments are published. All terms require authorised assessment."
+      ]
+    ]
+  },
+  {
+    "slug": "territories",
+    "title": "School location and territory evaluation",
+    "description": "Explore how a proposed school catchment could be assessed.",
+    "sections": [
+      [
+        "Catchment assessment",
+        "Consider school-age population, accessibility, competition, residential growth and existing campus overlap."
+      ],
+      [
+        "Territory status",
+        "No territory is advertised as available or reserved in this concept. Management must approve any territorial rights."
+      ]
+    ]
+  },
+  {
+    "slug": "campuses",
+    "title": "Explore The Lexicon Schools",
+    "description": "Discover the existing school network without implying licensing status.",
+    "sections": [
+      [
+        "Existing campuses",
+        "Explore Wagholi and Hadapsar through their school websites. Existing schools are not represented as licensed partner campuses."
+      ]
+    ]
+  },
+  {
+    "slug": "faq",
+    "title": "School brand licensing FAQs",
+    "description": "Answers about affiliation, licensing fees, existing schools and approvals.",
+    "sections": [
+      [
+        "Does licensing grant CBSE affiliation?",
+        "No. Recognition, affiliation and relevant permissions are separate and must be obtained under applicable rules."
+      ],
+      [
+        "What is the licensing fee?",
+        "No authorised price has been published in this concept. Commercial terms require a verified project review."
+      ],
+      [
+        "Can an existing school explore a partnership?",
+        "Yes, as a proposed pathway subject to assessment and authorisation."
+      ],
+      [
+        "Does a project brief reserve a territory?",
+        "No. A project brief is not an approval, reservation or binding offer."
+      ]
+    ]
+  },
+  {
+    "slug": "knowledge",
+    "title": "School development knowledge centre",
+    "description": "Practical educational institution planning resources.",
+    "sections": [
+      [
+        "Before establishing a school",
+        "Review the eligible governing structure, local recognition requirements, land and safety obligations, affiliation pathway and operational budget."
+      ],
+      [
+        "Official sources",
+        "Consult current CBSE affiliation bye-laws and relevant state education authorities. Seek qualified legal and financial advice."
+      ]
+    ]
+  },
+  {
+    "slug": "privacy",
+    "title": "Prototype privacy and data handling",
+    "description": "Data handling limitations of the LexBL prototype.",
+    "sections": [
+      [
+        "Prototype mode",
+        "Use fictional information only. The default project brief is local and not transmitted or retained."
+      ],
+      [
+        "Controlled testing",
+        "The optional PHP endpoint accepts fictional project data only. Production collection requires an approved privacy notice, access control, retention policy and secure hosting."
+      ]
+    ]
+  }
+]
