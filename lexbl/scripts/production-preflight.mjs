@@ -1,0 +1,10 @@
+import {readFileSync,existsSync} from 'node:fs';
+const c=JSON.parse(readFileSync('data/launch.json','utf8'));const missing=[];
+for(const k of ['productionReleaseApproved','commercialClaimsApproved','editorialApproved','assetRightsApproved','liveIntakeApproved','brochureApproved'])if(c[k]!==true)missing.push(k);
+for(const k of ['approvedOfficialOrigin','approvedPublicPath','privacyVersion','privacyNotice','officialEmail','officialPhone','brochurePath'])if(typeof c[k]!=='string'||!c[k].trim())missing.push(k);
+if(c.approvedOfficialOrigin&&(!/^https:\/\/[a-z0-9.-]+(?::[0-9]+)?$/i.test(c.approvedOfficialOrigin)||/stage\.|localhost|127\.0\.0\.1/i.test(c.approvedOfficialOrigin)))missing.push('production HTTPS origin');
+if(c.approvedPublicPath&&(!/^\/[a-zA-Z0-9/_-]*\/$/.test(c.approvedPublicPath)||c.approvedPublicPath!==process.env.NEXT_PUBLIC_BASE_PATH+'/'))missing.push('approved production path mismatch');
+if(c.approvedOfficialOrigin!==process.env.NEXT_PUBLIC_SITE_ORIGIN)missing.push('production origin mismatch');
+if(c.brochurePath&&(!/^\/media\/[a-zA-Z0-9_-]+\.pdf$/.test(c.brochurePath)||!existsSync('public'+c.brochurePath)))missing.push('approved PDF asset');
+if(c.analyticsEnabled&&!/^G-[A-Z0-9]{4,20}$/.test(c.ga4MeasurementId))missing.push('valid GA4 measurement ID');
+if(missing.length){console.error('Production blocked: '+[...new Set(missing)].join(', '));process.exit(1)}console.log('Configuration preflight passed; hosting, legal and editorial release checks remain mandatory');

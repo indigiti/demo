@@ -1,0 +1,76 @@
+{
+  "status": "draft-not-approved",
+  "channels": [
+    {
+      "channel": "Main and campus websites",
+      "format": "Permanent Partner With Us navigation and non-interruptive banner",
+      "owner": "Website team",
+      "cadence": "Persistent after approval"
+    },
+    {
+      "channel": "LinkedIn",
+      "format": "Leadership-led institutional insights",
+      "owner": "Communications",
+      "cadence": "Weekly proposed"
+    },
+    {
+      "channel": "Instagram / Facebook",
+      "format": "1:1 and 4:5 cards, 9:16 stories",
+      "owner": "Creative team",
+      "cadence": "Weekly proposed"
+    },
+    {
+      "channel": "YouTube",
+      "format": "Founder message, authorised campus tour, STEM demonstration",
+      "owner": "Media team",
+      "cadence": "As approved"
+    },
+    {
+      "channel": "Pune Times Mirror / Civic Mirror",
+      "format": "English and Marathi print, ePaper and digital banners",
+      "owner": "Publisher and communications",
+      "cadence": "Approved inventory only"
+    }
+  ],
+  "directories": [
+    {
+      "name": "Franchise India",
+      "url": "https://www.franchiseindia.com/",
+      "status": "Eligibility and terms unverified; no listing submitted"
+    },
+    {
+      "name": "Business Franchise",
+      "url": "https://www.businessfranchise.in/",
+      "status": "Eligibility and terms unverified; no listing submitted"
+    },
+    {
+      "name": "SMERGERS",
+      "url": "https://www.smergers.com/",
+      "status": "Eligibility and terms unverified; no listing submitted"
+    },
+    {
+      "name": "FranchiseChuno",
+      "url": "https://franchisechuno.com/",
+      "status": "Eligibility and terms unverified; no listing submitted"
+    },
+    {
+      "name": "Forefind",
+      "url": "https://forefind.com/",
+      "status": "Eligibility and terms unverified; no listing submitted"
+    }
+  ],
+  "creative": {
+    "en": {
+      "headline": "Build your own K–12 institution",
+      "body": "Explore a proposed Lexicon Brand Licensing partnership.",
+      "cta": "Explore partnership"
+    },
+    "mr": {
+      "headline": "आपली स्वतःची शाळा उभारण्याची संधी",
+      "body": "लेक्सिकॉन ब्रँड लायसन्सिंगच्या प्रस्तावित भागीदारीविषयी माहिती घ्या.",
+      "cta": "भागीदारीविषयी जाणून घ्या",
+      "status": "Draft translation; professional localisation and approval required"
+    }
+  },
+  "notes": "No price, publisher masthead, guaranteed availability or paid placement assumed."
+}

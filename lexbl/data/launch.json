@@ -5,5 +5,15 @@
   "liveIntakeApproved": false,
   "approvedOfficialOrigin": null,
   "analyticsEnabled": false,
-  "notes": "Public staging uses fictional records only. Obtain management and legal approval of programme, project capital, terms, content, privacy and contact channel before enabling production."
+  "notes": "Public staging uses fictional records only. Obtain management and legal approval of programme, project capital, terms, content, privacy and contact channel before enabling production.",
+  "editorialApproved": false,
+  "assetRightsApproved": false,
+  "privacyVersion": "",
+  "privacyNotice": "",
+  "officialEmail": "",
+  "officialPhone": "",
+  "brochurePath": "",
+  "ga4MeasurementId": "",
+  "productionReleaseApproved": false,
+  "approvedPublicPath": ""
 }
