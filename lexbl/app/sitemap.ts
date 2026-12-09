@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import content from '@/data/content.json';import {indexable,url} from '@/lib/site';export const dynamic='force-static';export default function sitemap():MetadataRoute.Sitemap{return indexable?['',...content.map(p=>p.slug),'apply','readiness'].map(p=>({url:url(p)})):[]}
