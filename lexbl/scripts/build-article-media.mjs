@@ -2,6 +2,7 @@ import {readFileSync,mkdirSync,existsSync,writeFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
 const manifest=JSON.parse(readFileSync('data/article-media.json','utf8'));
+const library=JSON.parse(readFileSync('data/editorial-photo-library.json','utf8'));
 const dir='public/media/editorial';mkdirSync(dir,{recursive:true});
 const colors={documents:'#bfa47c',finance:'#84aca7',site:'#94b4be',campus:'#d8b987',network:'#b6a5c4',learning:'#c0b28d'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
@@ -23,10 +24,16 @@ for(const [slug,m] of Object.entries(manifest)){
  const evidenceSvg=svg(1200,500,text(45,76,'Evidence to review',34,'#142b43',600)+text(45,115,'Record source, owner, status and review date.',23,'#52616c')+m.evidence.map((s,i)=>{const x=42+i*390;return '<rect x="'+x+'" y="158" width="338" height="260" rx="12" fill="#fffaf0" stroke="#c2b398"/><circle cx="'+(x+48)+'" cy="210" r="24" fill="#142b43"/><path d="M'+(x+36)+' 210l9 10 15 -21" stroke="#dfbf89" stroke-width="4" fill="none"/>'+wrap(s,20).map((v,j)=>text(x+24,280+j*37,v,28,'#142b43',600)).join('')+text(x+24,385,'Evidence  /  Review',20,'#52616c')}).join('')+text(45,470,'Illustrative checklist — verify project-specific requirements.',19,'#52616c'));
  const stock=m.stock;
  if(stock){assert(['pixabay','pexels'].includes(stock.provider));assert(/^[0-9]+$/.test(String(stock.id)));assert(stock.approved===true&&stock.reviewer&&stock.reviewedAt&&stock.rightsNote&&stock.alt&&stock.author);const u=new URL(stock.source);assert(u.protocol==='https:'&&u.hostname===(stock.provider==='pixabay'?'pixabay.com':'www.pexels.com'));assert(stock.file==='editorial-stock/'+stock.provider+'-'+stock.id+'.webp');assert(existsSync('public/media/'+stock.file));}
- const hero=stock?'public/media/'+stock.file:m.featured?'public/media/'+m.featured+'.webp':Buffer.from(heroSvg);
+ const hero=stock?'public/media/'+stock.file:m.featured?'public/media/'+library[m.featured].file:Buffer.from(heroSvg);
  for(const [kind,input,w,h] of [['hero',hero,1200,675],['flow',Buffer.from(flowSvg),1200,520],['evidence',Buffer.from(evidenceSvg),1200,500]]){
-  for(const width of [640,1200]){const height=Math.round(width*h/w);const img=sharp(input).rotate().resize(width,height,{fit:'cover'});await img.clone().webp({quality:82}).toFile(prefix+'-'+kind+'-'+width+'.webp');await img.clone().avif({quality:55,effort:3}).toFile(prefix+'-'+kind+'-'+width+'.avif')}
+  for(const width of (kind==='hero'?[640,1200,1600]:[640,1200])){const height=Math.round(width*h/w);const img=sharp(input).rotate().resize(width,height,{fit:'cover'});for(const format of ['webp','avif']){const path=prefix+'-'+kind+'-'+width+'.'+format;const limit=kind==='hero'?200000:100000;let done=false;for(const quality of (format==='webp'?[82,74,66,58,48,38,28]:[55,48,40,32,24])){const bytes=await img.clone().toFormat(format,{quality}).toBuffer();if(bytes.length<=limit){writeFileSync(path,bytes);done=true;break;}}assert(done,'Image exceeds budget '+path);}}
   if(kind==='hero')await sharp(input).rotate().resize(1200,675,{fit:'cover'}).jpeg({quality:85}).toFile(prefix+'-og.jpg');
  }
 }
 console.log('Built local responsive article media for '+Object.keys(manifest).length+' guides');
+
+// Retain native source dimensions for low-resolution school photographs; no fake detail.
+const seen=new Map();const audit=[];
+for(const [id,m] of Object.entries(library)){assert(/^[a-z0-9-]+$/.test(id));assert(m.alt&&m.source&&m.rights);const source='public/media/'+m.file;assert(existsSync(source),source);const meta=await sharp(source).metadata();assert(meta.width&&meta.height);const raw=await sharp(source).flatten({background:'#fff'}).grayscale().resize(9,8,{fit:'fill'}).raw().toBuffer();let hash='';for(let y=0;y<8;y++)for(let x=0;x<8;x++)hash+=raw[y*9+x]>raw[y*9+x+1]?'1':'0';const similar=[...seen].filter(([key,h])=>[...h].reduce((n,v,i)=>n+(v!==hash[i]?1:0),0)<=5).map(([k])=>k);seen.set(id,hash);audit.push({id,width:meta.width,height:meta.height,dHash:hash,similar,source:m.source});for(const width of [320,640,1200])for(const format of ['webp','avif']){const image=sharp(source).rotate().resize({width,withoutEnlargement:true});let done=false;for(const quality of (format==='webp'?[80,70,60,50,40,30]:[52,44,36,28,20])){const bytes=await image.clone().toFormat(format,{quality}).toBuffer();if(bytes.length<=100000){writeFileSync(dir+'/photo-'+id+'-'+width+'.'+format,bytes);done=true;break}}assert(done,'Context photo exceeds budget: '+id)}}
+writeFileSync(dir+'/library-audit.json',JSON.stringify(audit,null,2));
+console.log('Photo-library dimensions, near-duplicate candidates and size budgets verified');
