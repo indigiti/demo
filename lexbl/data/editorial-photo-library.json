@@ -1,0 +1,122 @@
+{
+  "facility-04": {
+    "file": "library/facility-04.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-07.json",
+    "sourceKey": "3668f2dc8ac252a803b1.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "facility-05": {
+    "file": "library/facility-05.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-07.json",
+    "sourceKey": "38a565855078404c020e.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "facility-03": {
+    "file": "library/facility-03.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-14.json",
+    "sourceKey": "663b8d0e969b66250b17.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "facility-01": {
+    "file": "library/facility-01.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-14.json",
+    "sourceKey": "754a31afef6333d40078.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "cbse-training": {
+    "file": "library/cbse-training.webp",
+    "source": "https://hadapsar.lexiconedu.in/gallery/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-14.json",
+    "sourceKey": "780895d3b30e2a161ff7.webp",
+    "sourceSection": "CBSE Training",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from CBSE Training",
+    "kind": "institutional-source"
+  },
+  "technology-04": {
+    "file": "library/technology-04.webp",
+    "source": "https://hadapsar.lexiconedu.in/lexicon-edge/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-14.json",
+    "sourceKey": "823c8d51d12abe982a74.webp",
+    "sourceSection": "The Tech Edge",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from The Tech Edge",
+    "kind": "institutional-source"
+  },
+  "facility-07": {
+    "file": "library/facility-07.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-18.json",
+    "sourceKey": "b119300fe6f7d22a91c7.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "teaching": {
+    "file": "library/teaching.webp",
+    "source": "https://hadapsar.lexiconedu.in/lexicon-edge/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-18.json",
+    "sourceKey": "b6acf9069af265c897fe.webp",
+    "sourceSection": "The Tech Edge",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from The Tech Edge",
+    "kind": "institutional-source"
+  },
+  "technology-01": {
+    "file": "library/technology-01.webp",
+    "source": "https://hadapsar.lexiconedu.in/lexicon-edge/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-18.json",
+    "sourceKey": "c12bbf6ee96e2d1ee8ce.webp",
+    "sourceSection": "The Tech Edge",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from The Tech Edge",
+    "kind": "institutional-source"
+  },
+  "technology-03": {
+    "file": "library/technology-03.webp",
+    "source": "https://hadapsar.lexiconedu.in/lexicon-edge/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-18.json",
+    "sourceKey": "c54d15c6211189940857.webp",
+    "sourceSection": "The Tech Edge",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from The Tech Edge",
+    "kind": "institutional-source"
+  }
+}
