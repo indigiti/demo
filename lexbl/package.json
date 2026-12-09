@@ -6,9 +6,10 @@
     "build": "next build",
     "typecheck": "tsc --noEmit",
     "verify": "node scripts/verify.mjs",
-    "prebuild": "node scripts/build-article-media.mjs",
-    "media:build": "node scripts/build-article-media.mjs",
-    "media:stock": "node scripts/stock-media.mjs"
+    "prebuild": "node scripts/materialise-curated-stock.mjs && node scripts/build-article-media.mjs",
+    "media:build": "node scripts/materialise-curated-stock.mjs && node scripts/build-article-media.mjs",
+    "media:stock": "node scripts/stock-media.mjs",
+    "media:review": "node scripts/media-review.mjs"
   },
   "dependencies": {
     "next": "^16.2.0",
