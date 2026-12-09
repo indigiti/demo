@@ -1,8 +1,8 @@
 [
   {
     "slug": "about",
-    "title": "About the proposed Lexicon partnership",
-    "description": "Understand the proposed institutional partnership and its relationship to The Lexicon Schools.",
+    "title": "About Lexicon Brand Licensing",
+    "description": "Explore the proposed Lexicon Brand Licensing framework for institutional K–12 school partnerships in India.",
     "sections": [
       [
         "Institutional purpose",
@@ -16,8 +16,8 @@
   },
   {
     "slug": "partnership-models",
-    "title": "K–12 school brand licensing models",
-    "description": "Explore greenfield schools, existing-school transformation and institutional alliances.",
+    "title": "Lexicon school brand licensing and partnership models",
+    "description": "Explore proposed K–12 school licensing pathways for new schools, existing institutions and education alliances.",
     "sections": [
       [
         "Greenfield school",
@@ -30,6 +30,10 @@
       [
         "Institutional alliance",
         "Explore a tailored model with an eligible educational institution, subject to due diligence and agreement."
+      ],
+      [
+        "Brand licensing and school franchise models",
+        "If you are comparing school franchises, review the contractual scope carefully. LexBL describes a proposed institutional brand licensing framework, not a confirmed conventional franchise package."
       ]
     ]
   },
@@ -99,9 +103,13 @@
   },
   {
     "slug": "investment",
-    "title": "School investment and feasibility",
-    "description": "Understand cost categories and financial planning for a school project.",
+    "title": "School franchise cost and brand licensing investment",
+    "description": "Understand K–12 school development costs and questions to ask about Lexicon school franchise fees or licensing investment.",
     "sections": [
+      [
+        "What does a Lexicon school franchise cost?",
+        "No authorised Lexicon franchise fee or brand licensing investment figure has been published in this concept. School project costs depend on land, infrastructure, staffing, local approvals and negotiated terms."
+      ],
       [
         "Cost categories",
         "Evaluate land, construction, equipment, staffing, working capital, financing and regulatory costs."
@@ -109,6 +117,10 @@
       [
         "Commercial terms",
         "No approved licensing prices, returns or exclusive territory commitments are published. All terms require authorised assessment."
+      ],
+      [
+        "What should a school investment plan include?",
+        "Separate one-time campus development, licensing charges if applicable, recurring operating costs, financing, working capital and contingency. Do not assume guaranteed returns or that an operating surplus is distributable profit."
       ]
     ]
   },
@@ -134,15 +146,23 @@
     "sections": [
       [
         "Existing campuses",
-        "Explore Wagholi and Hadapsar through their school websites. Existing schools are not represented as licensed partner campuses."
+        "Explore Wagholi, Hadapsar and Kalyani Nagar through their school websites. Existing schools are not represented as licensed partner campuses or evidence of franchise availability."
       ]
     ]
   },
   {
     "slug": "faq",
-    "title": "School brand licensing FAQs",
-    "description": "Answers about affiliation, licensing fees, existing schools and approvals.",
+    "title": "Lexicon Brand Licensing and school franchise FAQs",
+    "description": "Answers for school promoters researching Lexicon school franchises, brand licensing, fees, eligibility and affiliation.",
     "sections": [
+      [
+        "Does Lexicon offer a school franchise?",
+        "LexBL presents a proposed institutional brand licensing programme. A conventional franchise offering, its commercial terms and availability have not been confirmed. Prospective institutions can explore the proposed licensing framework, subject to authorisation."
+      ],
+      [
+        "How can I apply for a Lexicon school franchise or licensing partnership?",
+        "Review the partnership models, promoter eligibility and project readiness checklist. The current concept lets you prepare a fictional project brief; it does not submit a live application or grant brand rights."
+      ],
       [
         "Does licensing grant CBSE affiliation?",
         "No. Recognition, affiliation and relevant permissions are separate and must be obtained under applicable rules."
@@ -173,6 +193,10 @@
       [
         "Official sources",
         "Consult current CBSE affiliation bye-laws and relevant state education authorities. Seek qualified legal and financial advice."
+      ],
+      [
+        "How to compare school franchise and brand licensing opportunities",
+        "Review the legal entity, rights to the trademark, governance responsibilities, support commitments, total project costs, renewal and termination conditions, and separate school recognition or affiliation requirements."
       ]
     ]
   },
@@ -188,6 +212,64 @@
       [
         "Controlled testing",
         "The optional PHP endpoint accepts fictional project data only. Production collection requires an approved privacy notice, access control, retention policy and secure hosting."
+      ]
+    ]
+  },
+  {
+    "slug": "lexicon-school-franchise",
+    "title": "Lexicon School Franchise or Brand Licensing?",
+    "description": "Looking for a Lexicon School Franchise? Understand the proposed Lexicon Brand Licensing model, eligibility, costs and how institutional partnerships differ from conventional franchises.",
+    "sections": [
+      [
+        "Is Lexicon Brand Licensing the same as a Lexicon School Franchise?",
+        "Lexicon Brand Licensing is the primary proposed institutional partnership framework described on this site. Brand licensing can grant defined rights to use a brand, while a franchise arrangement may include a broader operating system and contractual controls. The actual classification depends on the signed agreement and applicable law. A conventional Lexicon school franchise package is not confirmed here."
+      ],
+      [
+        "Who can explore a K–12 school brand licensing partnership?",
+        "Eligible educational trusts, societies, Section 8 companies and other legally permitted institutions may explore the proposed framework. Actual eligibility depends on applicable education rules, governance, financing, infrastructure and authorised review."
+      ],
+      [
+        "What is the Lexicon School Franchise cost or licensing fee?",
+        "There is no approved franchise price, licensing fee, minimum investment or promised return published in this concept. Prospective institutions should assess land, construction, staffing, working capital, regulatory costs and any agreed licensing charges."
+      ],
+      [
+        "Does a CBSE school franchise guarantee affiliation?",
+        "No. A brand licence or franchise does not automatically grant school recognition, CBSE affiliation or regulatory permission. Each institution must meet applicable requirements independently."
+      ],
+      [
+        "Can I convert an existing school to the Lexicon brand?",
+        "Existing school transformation is one proposed partnership pathway. Current approvals, governance, infrastructure and brand readiness must be reviewed before any agreement or authorised use."
+      ],
+      [
+        "How do I start a partnership discussion?",
+        "Review the partnership models, eligibility, investment planning and project readiness pages. The current site is a concept preview with fictional project brief preparation only, not a live application or territory reservation."
+      ]
+    ]
+  },
+  {
+    "slug": "school-brand-licensing-india",
+    "title": "School brand licensing in India: a promoter's guide",
+    "description": "Compare school brand licensing, K–12 school franchise opportunities and institutional partnership considerations in India.",
+    "sections": [
+      [
+        "What is school brand licensing?",
+        "A school brand licensing arrangement defines permitted use of a brand and agreed standards under a contract. It does not replace the institution's legal governance or regulatory obligations."
+      ],
+      [
+        "School franchise vs brand licensing: what should promoters compare?",
+        "Compare trademark rights, academic and operational support, control over decisions, fees, territorial rights, quality reviews, renewal and exit conditions. These terms differ by agreement; a label alone does not determine the obligations."
+      ],
+      [
+        "What does it take to establish a K–12 school in India?",
+        "Evaluate the proposed governing entity, location, land use, infrastructure, staffing, child safety, financial resources and recognition or affiliation pathway. Requirements vary by state and board."
+      ],
+      [
+        "What should a school promoter verify before signing?",
+        "Request proof of licensing authority, written scope of support, a transparent fee schedule, clear territorial terms, governance responsibilities and legal review. Do not rely on verbal promises of affiliation, approval or financial returns."
+      ],
+      [
+        "How does Lexicon Brand Licensing fit in?",
+        "LexBL is a proposed institutional partnership concept. Explore its possible greenfield, existing-school transformation and alliance pathways; actual terms require authorised approval."
       ]
     ]
   }
