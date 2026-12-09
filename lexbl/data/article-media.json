@@ -14,9 +14,21 @@
       "Deliverables",
       "Cost & risk"
     ],
-    "photo": "",
-    "featured": "",
-    "stock": null
+    "photo": "facility-03",
+    "featured": "learning-together",
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-03",
+        "after": 4
+      },
+      {
+        "asset": "faculty",
+        "after": 8
+      }
+    ],
+    "takeaway": "Prepare a comparison matrix before a brand discussion. Record educational fit, actual service deliverables, contract dependencies and evidence separately. A missing written commitment remains unresolved, even if a campus visit is encouraging.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "lexicon-partnership-preparation": {
     "title": "Prepare a partnership dossier",
@@ -33,9 +45,21 @@
       "Site",
       "Readiness"
     ],
-    "photo": "learning-together",
+    "photo": "facility-03",
     "featured": "learning-together",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-03",
+        "after": 4
+      },
+      {
+        "asset": "facility-04",
+        "after": 8
+      }
+    ],
+    "takeaway": "Prepare a one-page executive brief and a separate evidence register. Include the proposed grade range, entity, site status and target decision. Use a non-confidential outline until an authorised due diligence channel is available.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-licensing-agreement-checklist": {
     "title": "Review the licence agreement",
@@ -52,9 +76,21 @@
       "Quality",
       "Exit"
     ],
-    "photo": "",
+    "photo": "facility-03",
     "featured": "",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-03",
+        "after": 4
+      },
+      {
+        "asset": "faculty",
+        "after": 8
+      }
+    ],
+    "takeaway": "For each proposed service, record the responsible entity, delivery date, acceptance criteria and charge. Ask counsel to examine the agreement and applicable education obligations. A verbal assurance should not be recorded as an executed commitment.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-project-budget": {
     "title": "Build a school project budget",
@@ -71,9 +107,21 @@
       "Opex",
       "Reserves"
     ],
-    "photo": "",
+    "photo": "facility-01",
     "featured": "",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-01",
+        "after": 4
+      },
+      {
+        "asset": "facility-07",
+        "after": 8
+      }
+    ],
+    "takeaway": "Build a monthly funding schedule. If ₹3 crore is payable before opening and ₹2 crore is available, the initial shortfall is ₹1 crore before contingency. This hypothetical example illustrates cash timing, not an approved project estimate.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-enrolment-forecast": {
     "title": "Forecast student enrolment",
@@ -90,9 +138,21 @@
       "Staffing",
       "Collections"
     ],
-    "photo": "learning-in-action",
+    "photo": "facility-02",
     "featured": "learning-in-action",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-02",
+        "after": 4
+      },
+      {
+        "asset": "technology-03",
+        "after": 8
+      }
+    ],
+    "takeaway": "A hypothetical Grade 1 capacity of 60 places and 45 confirmed admissions gives 75% occupancy. Forecast remaining grades separately. Do not convert enquiry totals directly into enrolment or treat projected collections as received cash.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-location-feasibility": {
     "title": "Evaluate a school location",
@@ -109,9 +169,21 @@
       "Access",
       "Cost"
     ],
-    "photo": "campus-wagholi",
-    "featured": "",
-    "stock": null
+    "photo": "transport",
+    "featured": "campus-wagholi",
+    "stock": null,
+    "context": [
+      {
+        "asset": "transport",
+        "after": 4
+      },
+      {
+        "asset": "facility-04",
+        "after": 8
+      }
+    ],
+    "takeaway": "Compare sites using the same travel-time observations and evaluation criteria. Record each survey date, access constraint and unverified land assumption. A photo of an existing school illustrates infrastructure only, not suitability of the proposed plot.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-campus-planning": {
     "title": "Plan spaces for learning",
@@ -128,9 +200,21 @@
       "Circulation",
       "Utilities"
     ],
-    "photo": "campus-hadapsar",
-    "featured": "",
-    "stock": null
+    "photo": "facility-01",
+    "featured": "campus-hadapsar",
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-01",
+        "after": 4
+      },
+      {
+        "asset": "experiential-01",
+        "after": 8
+      }
+    ],
+    "takeaway": "Translate the timetable into a room schedule: intended grades, teaching spaces, laboratories, supervision, storage and movement. Record which facilities are essential before opening, then ask qualified designers to establish the applicable specifications.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "cbse-affiliation-and-school-licensing": {
     "title": "Distinguish the approvals",
@@ -147,9 +231,21 @@
       "Evidence",
       "Status"
     ],
-    "photo": "",
+    "photo": "facility-06",
     "featured": "",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-06",
+        "after": 4
+      },
+      {
+        "asset": "facility-03",
+        "after": 8
+      }
+    ],
+    "takeaway": "Maintain separate columns for brand permission, school recognition and board affiliation. Record the issuing party, scope, status and date of each. A photograph of an existing school does not establish another institution's regulatory status.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-governing-entity": {
     "title": "Build institutional governance",
@@ -166,9 +262,21 @@
       "Property",
       "Accountability"
     ],
-    "photo": "",
-    "featured": "",
-    "stock": null
+    "photo": "training-02",
+    "featured": "faculty",
+    "stock": null,
+    "context": [
+      {
+        "asset": "training-02",
+        "after": 4
+      },
+      {
+        "asset": "facility-03",
+        "after": 8
+      }
+    ],
+    "takeaway": "Use a governance decision register with authority, approval date, conflict disclosure and follow-up owner. Keep the proposed entity's obligations distinct from those of the landowner, promoter and potential licensor.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-conversion-planning": {
     "title": "Plan a responsible transition",
@@ -185,9 +293,21 @@
       "Staff",
       "Systems"
     ],
-    "photo": "campus-kalyani",
-    "featured": "",
-    "stock": null
+    "photo": "facility-02",
+    "featured": "campus-kalyani",
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-02",
+        "after": 4
+      },
+      {
+        "asset": "facility-03",
+        "after": 8
+      }
+    ],
+    "takeaway": "Compare the current school against the proposed operating model before budgeting identity changes. Identify the tasks that protect students during transition, and the approvals that must be confirmed before any announcement.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-academic-quality-framework": {
     "title": "Design the learning framework",
@@ -204,9 +324,21 @@
       "Teachers",
       "Support"
     ],
-    "photo": "learning-in-action",
+    "photo": "teaching",
     "featured": "learning-in-action",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "teaching",
+        "after": 4
+      },
+      {
+        "asset": "experiential-01",
+        "after": 8
+      }
+    ],
+    "takeaway": "Select a small set of learning indicators and review actual student work alongside teaching observations. Assign responsibility for follow-up. Existing classroom images illustrate the learning environment, not guaranteed outcomes.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-leadership-recruitment": {
     "title": "Prepare the school team",
@@ -223,9 +355,21 @@
       "Teachers",
       "Support staff"
     ],
-    "photo": "learning-together",
-    "featured": "learning-together",
-    "stock": null
+    "photo": "cbse-training",
+    "featured": "faculty",
+    "stock": null,
+    "context": [
+      {
+        "asset": "cbse-training",
+        "after": 4
+      },
+      {
+        "asset": "training-02",
+        "after": 8
+      }
+    ],
+    "takeaway": "For each teaching role, list the required qualifications, timetable coverage, selection evidence and induction tasks. Estimate staffing needs from the intended grade structure rather than a single headline ratio.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-child-safety-governance": {
     "title": "Plan safeguarding responsibly",
@@ -242,9 +386,21 @@
       "Reporting",
       "Emergency readiness"
     ],
-    "photo": "campus-hadapsar",
-    "featured": "",
-    "stock": null
+    "photo": "transport",
+    "featured": "campus-hadapsar",
+    "stock": null,
+    "context": [
+      {
+        "asset": "transport",
+        "after": 4
+      },
+      {
+        "asset": "facility-05",
+        "after": 8
+      }
+    ],
+    "takeaway": "Document the supervision and access risks in each operational area. Assign an owner, escalation path and evidence of corrective action. Existing transport photographs are not proof that a proposed school's safety arrangements meet requirements.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-opening-checklist": {
     "title": "Prepare the school to open",
@@ -261,9 +417,21 @@
       "Staffing",
       "Facilities"
     ],
-    "photo": "campus-wagholi",
-    "featured": "",
-    "stock": null
+    "photo": "facility-01",
+    "featured": "campus-wagholi",
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-01",
+        "after": 4
+      },
+      {
+        "asset": "facility-07",
+        "after": 8
+      }
+    ],
+    "takeaway": "Use a readiness gate with named reviewers for safety, permissions, staffing, equipment and family communication. An unfinished mandatory task cannot be cleared merely because a launch date is approaching.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-quality-audits": {
     "title": "Make quality reviews useful",
@@ -280,9 +448,21 @@
       "Operational",
       "Governance"
     ],
-    "photo": "",
-    "featured": "",
-    "stock": null
+    "photo": "cbse-training",
+    "featured": "faculty",
+    "stock": null,
+    "context": [
+      {
+        "asset": "cbse-training",
+        "after": 4
+      },
+      {
+        "asset": "research-02",
+        "after": 8
+      }
+    ],
+    "takeaway": "Record each review finding with the observation, source, responsible owner and follow-up date. Separate confirmed compliance failures from improvement suggestions, and verify completion rather than closing findings on verbal assurance.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "lexicon-licensing-considerations": {
     "title": "Explore educational fit",
@@ -299,9 +479,21 @@
       "Support",
       "Rights"
     ],
-    "photo": "learning-together",
+    "photo": "teaching",
     "featured": "learning-together",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "teaching",
+        "after": 4
+      },
+      {
+        "asset": "school-community",
+        "after": 8
+      }
+    ],
+    "takeaway": "Assess educational alignment through published school philosophy, observed practice and authorised service commitments. The proposed partner's own resources and governance determine whether the model is practical.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "township-school-development": {
     "title": "Plan a township school",
@@ -318,9 +510,21 @@
       "Infrastructure",
       "Governance"
     ],
-    "photo": "",
-    "featured": "",
-    "stock": null
+    "photo": "transport",
+    "featured": "campus-kalyani",
+    "stock": null,
+    "context": [
+      {
+        "asset": "transport",
+        "after": 4
+      },
+      {
+        "asset": "facility-04",
+        "after": 8
+      }
+    ],
+    "takeaway": "Model housing occupancy and school demand as separate assumptions. A completed housing unit is not an enrolled student. Match campus phases to observed access, population and funding rather than developer marketing dates.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "landowner-school-planning": {
     "title": "Assess a potential school site",
@@ -337,9 +541,21 @@
       "Access",
       "Approvals"
     ],
-    "photo": "",
-    "featured": "",
-    "stock": null
+    "photo": "facility-04",
+    "featured": "campus-wagholi",
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-04",
+        "after": 4
+      },
+      {
+        "asset": "transport",
+        "after": 8
+      }
+    ],
+    "takeaway": "Create a site evidence pack covering title or tenure status, permitted use, utilities and access. Keep confidential title documents private and obtain a qualified professional review before irreversible land expenditure.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "school-capital-planning": {
     "title": "Understand project capital",
@@ -356,9 +572,21 @@
       "Operations",
       "Brand charges"
     ],
-    "photo": "",
+    "photo": "facility-07",
     "featured": "",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-07",
+        "after": 4
+      },
+      {
+        "asset": "facility-01",
+        "after": 8
+      }
+    ],
+    "takeaway": "Separate capital purchases, recurring operating costs and contractual service charges. For example, a hypothetical ₹40 lakh equipment package plus ₹8 lakh annual upkeep represents different funding obligations. Do not infer a Lexicon fee from these figures.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "maharashtra-school-feasibility": {
     "title": "Evaluate regional feasibility",
@@ -375,9 +603,21 @@
       "Authority",
       "Resources"
     ],
-    "photo": "campus-wagholi",
-    "featured": "",
-    "stock": null
+    "photo": "school-community",
+    "featured": "campus-hadapsar",
+    "stock": null,
+    "context": [
+      {
+        "asset": "school-community",
+        "after": 4
+      },
+      {
+        "asset": "transport",
+        "after": 8
+      }
+    ],
+    "takeaway": "Use a dated locality dossier rather than state-wide assumptions. Compare occupied housing, road access, comparable schools, recruitment conditions and site constraints for each candidate location. Record the evidence limits.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "stem-school-design": {
     "title": "Design practical learning",
@@ -394,9 +634,21 @@
       "Safety",
       "Curriculum"
     ],
-    "photo": "learning-in-action",
+    "photo": "experiential-01",
     "featured": "learning-in-action",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "experiential-01",
+        "after": 4
+      },
+      {
+        "asset": "research-03",
+        "after": 8
+      }
+    ],
+    "takeaway": "Link practical activities to specific learning objectives. A microscope session could assess observation, explanation and recording rather than completion alone. Confirm the specialist programme scope and supervision requirements independently.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "institutional-credibility": {
     "title": "Verify institutional evidence",
@@ -413,9 +665,21 @@
       "Delivery",
       "Governance"
     ],
-    "photo": "campus-hadapsar",
-    "featured": "",
-    "stock": null
+    "photo": "school-community",
+    "featured": "faculty",
+    "stock": null,
+    "context": [
+      {
+        "asset": "school-community",
+        "after": 4
+      },
+      {
+        "asset": "facility-04",
+        "after": 8
+      }
+    ],
+    "takeaway": "For each credibility claim, record the original issuer, publication date and exact scope. Existing faculty and campus photographs support institutional context only; they do not establish the success of an independent licensee.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "existing-school-brand-evaluation": {
     "title": "Evaluate a brand transition",
@@ -432,9 +696,21 @@
       "Costs",
       "Approvals"
     ],
-    "photo": "",
-    "featured": "",
-    "stock": null
+    "photo": "training-02",
+    "featured": "campus-kalyani",
+    "stock": null,
+    "context": [
+      {
+        "asset": "training-02",
+        "after": 4
+      },
+      {
+        "asset": "facility-02",
+        "after": 8
+      }
+    ],
+    "takeaway": "Compare internal improvement, targeted specialist support and a wider brand transition against the same baseline. Identify costs, implementation burden and student continuity for each option before recommending a change.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "education-group-capabilities": {
     "title": "Map specialist capabilities",
@@ -451,9 +727,21 @@
       "STEM",
       "Support"
     ],
-    "photo": "learning-together",
+    "photo": "technology-01",
     "featured": "learning-together",
-    "stock": null
+    "stock": null,
+    "context": [
+      {
+        "asset": "technology-01",
+        "after": 4
+      },
+      {
+        "asset": "research-02",
+        "after": 8
+      }
+    ],
+    "takeaway": "Create a service matrix with provider, intended learners, frequency, delivery owner and fee basis. Verify separately whether each capability is included, optional or only proposed.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   },
   "campus-visit-questions": {
     "title": "Plan a focused campus visit",
@@ -470,8 +758,20 @@
       "Facilities",
       "Governance"
     ],
-    "photo": "campus-kalyani",
-    "featured": "",
-    "stock": null
+    "photo": "facility-03",
+    "featured": "campus-hadapsar",
+    "stock": null,
+    "context": [
+      {
+        "asset": "facility-03",
+        "after": 4
+      },
+      {
+        "asset": "experiential-01",
+        "after": 8
+      }
+    ],
+    "takeaway": "Prepare visit questions in three groups: observed educational practice, site-specific facilities and contractual services. Record observations separately from commitments and request authorised written clarification for the latter.",
+    "qualityNote": "Source-linked educational context; not proof of a proposed project or approved service."
   }
 }
