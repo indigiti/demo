@@ -1,0 +1,58 @@
+{
+  "records": [
+    {
+      "id": "demo-001",
+      "name": "Sample Institution A",
+      "city": "Pune (illustrative)",
+      "profile": "Existing school owner",
+      "stage": "New",
+      "tasks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "territory": "Not allocated",
+      "agreement": "Not started",
+      "audit": "Not started"
+    },
+    {
+      "id": "demo-002",
+      "name": "Sample Institution B",
+      "city": "Nashik (illustrative)",
+      "profile": "Developer",
+      "stage": "Feasibility",
+      "tasks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "territory": "Review only",
+      "agreement": "Not started",
+      "audit": "Not started"
+    },
+    {
+      "id": "demo-003",
+      "name": "Sample Institution C",
+      "city": "Nagpur (illustrative)",
+      "profile": "Education promoter",
+      "stage": "Due diligence",
+      "tasks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "territory": "Review only",
+      "agreement": "Draft",
+      "audit": "Not started"
+    }
+  ]
+}

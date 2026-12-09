@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import {url} from '@/lib/site';import Feasibility from '@/components/feasibility';
+export const metadata:Metadata={title:'School project feasibility simulator',description:'Illustrative five-year school enrolment, capital and operating cash planning tool.',alternates:{canonical:url('feasibility')}};
+export default function Page(){return <><header className="interior-hero"><div className="shell"><div className="eyebrow light"><span/> Institutional planning</div><h1>School feasibility simulator</h1><p>Explore the effect of enrolment, investment and costs before committing to detailed professional feasibility.</p></div></header><section className="shell section-space"><Feasibility/></section></>}
