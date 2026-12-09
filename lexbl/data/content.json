@@ -527,6 +527,10 @@
         "Create an approval process for the initial budget and for subsequent changes. Record package owners, approved amounts, committed orders, actual payments, remaining estimates and forecast cost at completion. Review differences monthly during development and investigate significant variances. Keep a clear record of related-party transactions and obtain appropriate approvals. Separate restricted or designated funds where applicable, and review accounting and reporting treatment with professional advisers. Document change requests before committing to additional work so that decisions are not driven by sunk costs. The governing body should understand the implications of each major change for cash needs, educational quality and the opening schedule. A budget is only useful if it remains connected to decisions after the first version is approved."
       ],
       [
+        "Reconcile the opening balance sheet",
+        "Ask the accountant to distinguish committed funds, outstanding supplier obligations, assets already acquired and expenditure still required before opening. Reconcile these balances against the monthly forecast. This prevents management from counting available financing twice or mistaking an unpaid invoice for a saving. Record material commitments even when the related cash payment is scheduled for a later period."
+      ],
+      [
         "Questions to resolve before committing capital",
         "Does the headline project investment include land? It depends on the specific estimate and must be clarified. Are licensing charges included? Only if the written cost schedule explicitly includes them. Can fees from an existing school be used for a new project? Obtain professional advice on applicable restrictions and governance. Is an operating balance a distributable profit? Not necessarily; institutional funds are subject to applicable rules and obligations. Can a generic calculator establish feasibility? No; local evidence and a full cash model are required. Prepare a package containing the scope definition, professional estimates, monthly cash forecast, enrolment assumptions, risk register and funding evidence. LexBL's feasibility simulator is an initial illustrative tool, not an approved investment proposal or substitute for detailed financial, educational and legal assessment."
       ]
@@ -590,6 +594,10 @@
         "Choose a set of internally consistent assumptions for each scenario. A downside case could combine slower initial enrolment, weaker continuation and a longer collection period. A stronger case might show greater demand but must still respect capacity and staffing constraints. Compare how each case changes the need for sections, recruitment and working capital. Identify actions that management can take without undermining essential educational standards, such as adjusting the timing of lawful future expansion. Record the circumstances that would trigger those actions. Avoid creating a downside case that is merely a slightly lower revenue number while leaving the operational implications unexplored. A useful forecast explains both the numbers and what the institution would do differently if demand evolves more slowly or more quickly than expected."
       ],
       [
+        "Use a grade-level reconciliation check",
+        "At every forecast update, reconcile opening enrolment, admissions, transfers, withdrawals and closing student numbers. Review whether apparent growth reflects genuine additional enrolment or merely a different reporting definition. Maintain separate capacity and demand figures for each grade so an available seat in one class is not counted as available capacity in another."
+      ],
+      [
         "Review the forecast throughout the academic cycle",
         "Set a regular review process for admissions, withdrawals, grade-level occupancy and fee collections. Compare actual results with the original forecast, explain differences and revise the next period's assumptions. Maintain a version history so management can understand how expectations changed. Ask whether an increase in enquiries actually improves confirmed enrolment and whether existing students continue at the expected rate. Respect the privacy of student and family information when using records for planning. Can a brand guarantee admissions? No. Should all planned places be counted as filled? No, capacity and demand are separate. Is a five-year forecast a fixed promise? It is a model that should change with evidence. Use the LexBL feasibility simulator to explore assumptions and prepare a more detailed grade-level model before making consequential decisions."
       ]
@@ -651,6 +659,10 @@
       [
         "Create a documented decision matrix",
         "Use mandatory gates for legal title, permitted use, essential safety and applicable education requirements. Sites with unresolved gates should be classified as conditional or unsuitable, rather than ranked as if they are already approved. For sites that can proceed to detailed assessment, consider demand evidence, travel access, campus suitability, development costs, expansion potential and execution risk. Define how each criterion is scored and identify the evidence behind it. Ask different specialists to review the aspects within their competence. Keep a separate register of open issues, expected resolution date and decision owner. A score is a way to organise evidence; it does not replace professional judgement, statutory approval or management authorisation. Review the comparison again if the site plan, catchment evidence or financing assumptions change."
+      ],
+      [
+        "Validate observations at different times",
+        "Repeat important access observations on different school days and, where appropriate, during seasonal weather changes. A single site visit can miss recurring traffic, drainage or access difficulties. Record the conditions under which each observation was made and seek professional confirmation of material constraints before making a binding property decision."
       ],
       [
         "Prepare the site dossier and next decision",
@@ -725,6 +737,10 @@
         "Create a register of design decisions, drawings, professional reviews, regulatory submissions and approvals. Record versions so contractors and school leadership are working from the current information. Establish who is authorised to approve changes and how those changes affect cost, safety and programme. For procurement, define required performance and installation conditions rather than selecting products only by purchase price. Plan testing, commissioning, warranties, operating instructions and staff training before handover. Create a defects and outstanding-work register with deadlines and owners. Ensure maintenance teams receive the information they need to operate the facilities safely. The governing body should review evidence of readiness rather than treating construction completion alone as permission to open. Obtain relevant professional and regulatory confirmation before allowing students to use new facilities."
       ],
       [
+        "Test the maintenance plan before handover",
+        "Ask facilities staff to review whether equipment, service areas and utility controls can be accessed safely for inspection and routine maintenance. Confirm who will receive operating instructions and arrange servicing. Include consumables, replacement schedules and service contracts in the operating budget. Record unresolved maintenance access issues before accepting completed work, rather than discovering them during the academic year."
+      ],
+      [
         "Frequently asked campus planning questions",
         "What is the minimum land requirement? It depends on the applicable school category, location, intended board and current rules; verify the current requirements directly. Can an existing building be converted into a school? Potentially, subject to site suitability, permissions and professional assessment. Does a Lexicon brand discussion provide an approved campus plan? No approved design or technical specification is published in this concept. Can essential facilities be added after opening? That depends on applicable requirements and the approved phased plan. Prepare a campus brief containing the grade programme, room schedule, site studies, circulation analysis, utilities, accessibility and safety review, capital estimate and approvals register. Use this document to guide professional design and a proposed partnership discussion rather than asking for a single generic school-building template."
       ]
@@ -795,6 +811,10 @@
       [
         "Maintain compliance beyond the initial approval",
         "Establish a review process for applicable ongoing obligations, including changes to facilities, management, staffing, disclosures and required records. Identify who monitors official circulars and informs the governing body when a relevant rule changes. Record deadlines and evidence of completion. Where changes to the managing entity, name, location or grades require a particular procedure, verify that procedure before implementing the change. Keep the brand governance schedule separate from the statutory compliance register so that contractual reviews do not obscure official requirements. Address material gaps through appropriate professional advice and corrective action. The institution remains responsible for its applicable legal and educational obligations throughout operation; an ongoing brand relationship does not remove those responsibilities or guarantee that every future change will be approved."
+      ],
+      [
+        "Keep a regulatory change log",
+        "Record each material circular, the date it was reviewed, the applicable requirement and the institutional action taken. Assign a named person to monitor relevant official updates. Where the interpretation affects expenditure or the planned opening date, seek appropriate confirmation and update the approvals register before relying on the earlier assumption."
       ],
       [
         "Frequently asked questions on affiliation and branding",
@@ -869,6 +889,10 @@
         "Prepare a non-confidential summary of the proposed entity, educational objectives, governance arrangements, decision-makers, relevant experience and status of the site. Identify what has been formally established and what is still under discussion. Maintain a separate secure register of constitutional documents, registrations, authorisations, contracts and professional advice. Do not submit confidential records or identity documents through the fictional LexBL enquiry form. If a formal due diligence process is authorised, confirm the purpose, destination and access controls for requested evidence. Ask the licensor to identify the actual party to any proposed agreement and which institutional approvals are required. The aim is to ensure that the relationship can be understood and administered by the governing organisation, rather than depending on informal understandings between individual promoters."
       ],
       [
+        "Maintain a register of delegated authority",
+        "Document which officers may sign routine contracts, authorise expenditure or communicate with authorities, and which matters must return to the governing body. Review these delegations when personnel change. Keep relevant resolutions and authorisations accessible to responsible officers. Professional advisers should confirm the legal validity of the proposed delegation arrangements."
+      ],
+      [
         "Questions before selecting a structure",
         "Can an individual who owns land automatically establish a CBSE-affiliated school? No; the applicable institutional and regulatory requirements must be met. Is a registered company necessarily eligible? Its structure, category and applicable education requirements need review. Does an education brand licence establish a governing entity? No. Can the brand partner make every decision for the school? The proposed decision rights must be assessed against institutional obligations and the actual agreement. Which structure is best? It depends on the project, governing objectives and applicable law; seek qualified advice. Before progressing, prepare a role diagram, a professional comparison of structures, a decision-rights schedule and a financial control plan. These are starting points for due diligence, not confirmation of eligibility for Lexicon Brand Licensing or any particular school approval."
       ]
@@ -935,6 +959,10 @@
       [
         "Use phased implementation and quality review gates",
         "Create a plan with clear gates for internal approval, professional review, agreement execution, regulatory changes, operational preparation and public communication. Identify evidence required before each gate and assign owners. Test changes to digital systems, records and communications before relying on them in daily operations. Review facilities and safety arrangements before opening any altered spaces. After implementation, compare actual progress with the original baseline, including staff readiness, learning experience and parent feedback. Record corrective actions and review dates. Where an issue affects legal compliance or safety, obtain appropriate advice and escalate it promptly. A phased process can reduce disruption, but it should not be used to permit unauthorised brand use or defer essential obligations. Keep the institution's educational continuity as the primary objective."
+      ],
+      [
+        "Separate baseline trends from transition outcomes",
+        "Review enrolment, staff retention and learning indicators over comparable periods before and after any authorised transition. Record changes in grade capacity, local competition, fees and operating conditions that could affect the comparison. This helps the governing body avoid attributing every improvement or decline to the new brand and identify areas where further support is needed."
       ],
       [
         "Frequently asked school transformation questions",
