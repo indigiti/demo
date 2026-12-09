@@ -10,3 +10,5 @@ private-data/
 
 /public/media/editorial/
 /.media-cache/
+
+/media-review.json
