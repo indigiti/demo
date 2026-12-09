@@ -1,0 +1,477 @@
+{
+  "school-franchise-due-diligence": {
+    "title": "Compare school partnerships",
+    "motif": "documents",
+    "query": "school franchise due diligence education meeting",
+    "steps": [
+      "Educational fit",
+      "Service evidence",
+      "Legal review",
+      "Decision gate"
+    ],
+    "evidence": [
+      "Rights",
+      "Deliverables",
+      "Cost & risk"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "lexicon-partnership-preparation": {
+    "title": "Prepare a partnership dossier",
+    "motif": "documents",
+    "query": "education institutional planning meeting",
+    "steps": [
+      "Promoter profile",
+      "Location brief",
+      "Capital plan",
+      "Discussion"
+    ],
+    "evidence": [
+      "Entity",
+      "Site",
+      "Readiness"
+    ],
+    "photo": "learning-together",
+    "featured": "learning-together",
+    "stock": null
+  },
+  "school-licensing-agreement-checklist": {
+    "title": "Review the licence agreement",
+    "motif": "documents",
+    "query": "contract review document desk",
+    "steps": [
+      "Authority",
+      "Rights & scope",
+      "Terms",
+      "Sign-off"
+    ],
+    "evidence": [
+      "Territory",
+      "Quality",
+      "Exit"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "school-project-budget": {
+    "title": "Build a school project budget",
+    "motif": "finance",
+    "query": "architectural construction project budget calculator",
+    "steps": [
+      "Scope",
+      "Capital costs",
+      "Monthly cash",
+      "Stress test"
+    ],
+    "evidence": [
+      "Capex",
+      "Opex",
+      "Reserves"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "school-enrolment-forecast": {
+    "title": "Forecast student enrolment",
+    "motif": "finance",
+    "query": "school admissions planning analytics desk",
+    "steps": [
+      "Grade capacity",
+      "New admissions",
+      "Continuing cohorts",
+      "Review"
+    ],
+    "evidence": [
+      "Demand",
+      "Staffing",
+      "Collections"
+    ],
+    "photo": "learning-in-action",
+    "featured": "learning-in-action",
+    "stock": null
+  },
+  "school-location-feasibility": {
+    "title": "Evaluate a school location",
+    "motif": "site",
+    "query": "school site planning map architecture",
+    "steps": [
+      "Catchment",
+      "Travel access",
+      "Site review",
+      "Compare"
+    ],
+    "evidence": [
+      "Demand",
+      "Access",
+      "Cost"
+    ],
+    "photo": "campus-wagholi",
+    "featured": "",
+    "stock": null
+  },
+  "school-campus-planning": {
+    "title": "Plan spaces for learning",
+    "motif": "campus",
+    "query": "modern school building classroom architecture",
+    "steps": [
+      "Grade plan",
+      "Room schedule",
+      "Safety review",
+      "Handover"
+    ],
+    "evidence": [
+      "Learning",
+      "Circulation",
+      "Utilities"
+    ],
+    "photo": "campus-hadapsar",
+    "featured": "",
+    "stock": null
+  },
+  "cbse-affiliation-and-school-licensing": {
+    "title": "Distinguish the approvals",
+    "motif": "documents",
+    "query": "school administration compliance paperwork",
+    "steps": [
+      "Brand rights",
+      "Recognition",
+      "Affiliation",
+      "Verify scope"
+    ],
+    "evidence": [
+      "Authority",
+      "Evidence",
+      "Status"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "school-governing-entity": {
+    "title": "Build institutional governance",
+    "motif": "network",
+    "query": "education governing board meeting",
+    "steps": [
+      "Entity review",
+      "Decision rights",
+      "Financial controls",
+      "Continuity"
+    ],
+    "evidence": [
+      "Governance",
+      "Property",
+      "Accountability"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "school-conversion-planning": {
+    "title": "Plan a responsible transition",
+    "motif": "campus",
+    "query": "school renovation education planning",
+    "steps": [
+      "Baseline",
+      "Compare options",
+      "Approvals",
+      "Continuity"
+    ],
+    "evidence": [
+      "Students",
+      "Staff",
+      "Systems"
+    ],
+    "photo": "campus-kalyani",
+    "featured": "",
+    "stock": null
+  },
+  "school-academic-quality-framework": {
+    "title": "Design the learning framework",
+    "motif": "learning",
+    "query": "students studying teacher classroom",
+    "steps": [
+      "Learning goals",
+      "Teaching plan",
+      "Assessment",
+      "Improve"
+    ],
+    "evidence": [
+      "Curriculum",
+      "Teachers",
+      "Support"
+    ],
+    "photo": "learning-in-action",
+    "featured": "learning-in-action",
+    "stock": null
+  },
+  "school-leadership-recruitment": {
+    "title": "Prepare the school team",
+    "motif": "network",
+    "query": "teachers professional development school leadership",
+    "steps": [
+      "Role profiles",
+      "Selection",
+      "Verification",
+      "Induction"
+    ],
+    "evidence": [
+      "Principal",
+      "Teachers",
+      "Support staff"
+    ],
+    "photo": "learning-together",
+    "featured": "learning-together",
+    "stock": null
+  },
+  "school-child-safety-governance": {
+    "title": "Plan safeguarding responsibly",
+    "motif": "campus",
+    "query": "school safe accessible entrance education",
+    "steps": [
+      "Accountability",
+      "Risk review",
+      "Staff training",
+      "Corrective action"
+    ],
+    "evidence": [
+      "Facilities",
+      "Reporting",
+      "Emergency readiness"
+    ],
+    "photo": "campus-hadapsar",
+    "featured": "",
+    "stock": null
+  },
+  "school-opening-checklist": {
+    "title": "Prepare the school to open",
+    "motif": "documents",
+    "query": "school construction classroom preparation",
+    "steps": [
+      "Feasibility",
+      "Development",
+      "Readiness",
+      "First term"
+    ],
+    "evidence": [
+      "Permissions",
+      "Staffing",
+      "Facilities"
+    ],
+    "photo": "campus-wagholi",
+    "featured": "",
+    "stock": null
+  },
+  "school-quality-audits": {
+    "title": "Make quality reviews useful",
+    "motif": "documents",
+    "query": "education quality assurance checklist",
+    "steps": [
+      "Standards",
+      "Evidence",
+      "Corrective action",
+      "Verification"
+    ],
+    "evidence": [
+      "Academic",
+      "Operational",
+      "Governance"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "lexicon-licensing-considerations": {
+    "title": "Explore educational fit",
+    "motif": "learning",
+    "query": "school students collaborative learning",
+    "steps": [
+      "Educational fit",
+      "Institution review",
+      "Service scope",
+      "Due diligence"
+    ],
+    "evidence": [
+      "Learning",
+      "Support",
+      "Rights"
+    ],
+    "photo": "learning-together",
+    "featured": "learning-together",
+    "stock": null
+  },
+  "township-school-development": {
+    "title": "Plan a township school",
+    "motif": "site",
+    "query": "residential township school master plan aerial",
+    "steps": [
+      "Housing occupancy",
+      "Site access",
+      "Campus phase",
+      "Funding"
+    ],
+    "evidence": [
+      "Demand",
+      "Infrastructure",
+      "Governance"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "landowner-school-planning": {
+    "title": "Assess a potential school site",
+    "motif": "site",
+    "query": "land plot architectural planning survey",
+    "steps": [
+      "Site profile",
+      "Professional review",
+      "Institutional role",
+      "Feasibility"
+    ],
+    "evidence": [
+      "Tenure",
+      "Access",
+      "Approvals"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "school-capital-planning": {
+    "title": "Understand project capital",
+    "motif": "finance",
+    "query": "school investment planning calculator blueprint",
+    "steps": [
+      "Cost schedule",
+      "Funding timing",
+      "Downside case",
+      "Review"
+    ],
+    "evidence": [
+      "Construction",
+      "Operations",
+      "Brand charges"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "maharashtra-school-feasibility": {
+    "title": "Evaluate regional feasibility",
+    "motif": "site",
+    "query": "Maharashtra urban school neighbourhood planning",
+    "steps": [
+      "Local catchment",
+      "Demand evidence",
+      "Site assessment",
+      "Feasibility"
+    ],
+    "evidence": [
+      "Market",
+      "Authority",
+      "Resources"
+    ],
+    "photo": "campus-wagholi",
+    "featured": "",
+    "stock": null
+  },
+  "stem-school-design": {
+    "title": "Design practical learning",
+    "motif": "learning",
+    "query": "school science STEM hands on learning materials",
+    "steps": [
+      "Learning goals",
+      "Activity design",
+      "Teacher prep",
+      "Evidence"
+    ],
+    "evidence": [
+      "Resources",
+      "Safety",
+      "Curriculum"
+    ],
+    "photo": "learning-in-action",
+    "featured": "learning-in-action",
+    "stock": null
+  },
+  "institutional-credibility": {
+    "title": "Verify institutional evidence",
+    "motif": "network",
+    "query": "school education institutional leadership planning",
+    "steps": [
+      "Published sources",
+      "Campus context",
+      "Authority",
+      "Review"
+    ],
+    "evidence": [
+      "History",
+      "Delivery",
+      "Governance"
+    ],
+    "photo": "campus-hadapsar",
+    "featured": "",
+    "stock": null
+  },
+  "existing-school-brand-evaluation": {
+    "title": "Evaluate a brand transition",
+    "motif": "documents",
+    "query": "school leadership strategy meeting",
+    "steps": [
+      "Baseline",
+      "Options",
+      "Continuity",
+      "Decision"
+    ],
+    "evidence": [
+      "Educational fit",
+      "Costs",
+      "Approvals"
+    ],
+    "photo": "",
+    "featured": "",
+    "stock": null
+  },
+  "education-group-capabilities": {
+    "title": "Map specialist capabilities",
+    "motif": "network",
+    "query": "education specialist collaboration planning",
+    "steps": [
+      "Needs",
+      "Providers",
+      "Agreed scope",
+      "Review"
+    ],
+    "evidence": [
+      "Academic",
+      "STEM",
+      "Support"
+    ],
+    "photo": "learning-together",
+    "featured": "learning-together",
+    "stock": null
+  },
+  "campus-visit-questions": {
+    "title": "Plan a focused campus visit",
+    "motif": "campus",
+    "query": "school campus tour educational architecture",
+    "steps": [
+      "Prepare questions",
+      "Observe",
+      "Clarify scope",
+      "Follow up"
+    ],
+    "evidence": [
+      "Learning",
+      "Facilities",
+      "Governance"
+    ],
+    "photo": "campus-kalyani",
+    "featured": "",
+    "stock": null
+  }
+}
