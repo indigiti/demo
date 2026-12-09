@@ -7,3 +7,8 @@ out/
 __pycache__/
 .venv/
 private-data/
+
+/public/media/editorial/
+/.media-cache/
+
+/media-review.json
