@@ -1,0 +1,42 @@
+name: LexBL CI
+on:
+  pull_request:
+    paths:
+      - 'lexbl/**'
+      - '.github/workflows/lexbl-ci.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'lexbl/**'
+      - '.github/workflows/lexbl-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lexbl
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run verify
+      - run: npm audit --omit=dev --audit-level=high
+      - run: php -l server/api/enquiry.php
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r ai/requirements.txt
+      - run: python -m unittest
+        working-directory: lexbl/ai
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexbl-static-preview
+          path: lexbl/out/
+          if-no-files-found: error

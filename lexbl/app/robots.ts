@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {indexable,siteUrl} from '@/lib/site';export const dynamic='force-static';export default function robots():MetadataRoute.Robots{return indexable?{rules:{userAgent:'*',allow:'/',disallow:['/api/','/admin/','/partner/']},sitemap:siteUrl+'/sitemap.xml'}:{rules:{userAgent:'*',allow:'/'}}}

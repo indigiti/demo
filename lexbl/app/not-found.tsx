@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <section className="shell py-20"><h1 className="text-4xl">Page not found</h1><Link href="/" className="mt-5 inline-block underline">Return to home</Link></section>}
