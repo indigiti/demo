@@ -118,5 +118,113 @@
     "rights": "Existing school source; staging reuse, production rights and consent review required.",
     "alt": "Existing Lexicon school source image from The Tech Edge",
     "kind": "institutional-source"
+  },
+  "facility-02": {
+    "file": "library/facility-02.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-21.json",
+    "sourceKey": "db6244d35304a059ecf9.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "training-02": {
+    "file": "library/training-02.webp",
+    "source": "https://hadapsar.lexiconedu.in/lexicon-edge/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-21.json",
+    "sourceKey": "dadd3bf699d5e275469d.webp",
+    "sourceSection": "Experiential Learning",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Experiential Learning",
+    "kind": "institutional-source"
+  },
+  "research-03": {
+    "file": "library/research-03.webp",
+    "source": "https://hadapsar.lexiconedu.in/gallery/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-21.json",
+    "sourceKey": "e3c32451bad18d1608f7.webp",
+    "sourceSection": "Research & Development",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Research & Development",
+    "kind": "institutional-source"
+  },
+  "research-02": {
+    "file": "library/research-02.webp",
+    "source": "https://hadapsar.lexiconedu.in/gallery/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-21.json",
+    "sourceKey": "e588893ed2ab4f09ae33.webp",
+    "sourceSection": "Research & Development",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Research & Development",
+    "kind": "institutional-source"
+  },
+  "experiential-01": {
+    "file": "library/experiential-01.webp",
+    "source": "https://hadapsar.lexiconedu.in/lexicon-edge/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-12.json",
+    "sourceKey": "5bce960f636c27f00df2.webp",
+    "sourceSection": "Experiential Learning",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Experiential Learning",
+    "kind": "institutional-source"
+  },
+  "facility-06": {
+    "file": "library/facility-06.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-12.json",
+    "sourceKey": "5e9a218a693eadb67457.webp",
+    "sourceSection": "Infrastructure",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Infrastructure",
+    "kind": "institutional-source"
+  },
+  "transport": {
+    "file": "library/transport.webp",
+    "source": "https://hadapsar.lexiconedu.in/facilities/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-05.json",
+    "sourceKey": "2323e927b943d7aea4b5.webp",
+    "sourceSection": "Transport & Bus Routes",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Transport & Bus Routes",
+    "kind": "institutional-source"
+  },
+  "school-community": {
+    "file": "library/school-community.webp",
+    "source": "https://hadapsar.lexiconedu.in/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-05.json",
+    "sourceKey": "22693311a5b99ccbc704.webp",
+    "sourceSection": "Lexicon — Beyond Borders",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Lexicon — Beyond Borders",
+    "kind": "institutional-source"
+  },
+  "faculty": {
+    "file": "library/faculty.webp",
+    "source": "https://hadapsar.lexiconedu.in/faculty/",
+    "sourceRepo": "indigiti/Lexicon-SC-26",
+    "sourceCommit": "d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b",
+    "sourcePack": "webhdp/asset-packs/pack-24.json",
+    "sourceKey": "eb33d5e4072fd6bee346.webp",
+    "sourceSection": "Staff photograph",
+    "rights": "Existing school source; staging reuse, production rights and consent review required.",
+    "alt": "Existing Lexicon school source image from Staff photograph",
+    "kind": "institutional-source"
   }
 }
