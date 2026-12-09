@@ -1,0 +1,7 @@
+Existing Lexicon school website assets reused for LexBL concept staging; review permission for licensing marketing before production publication.
+Source repository: indigiti/Lexicon-SC-26, revision d633922b5fc1d0fc5eaa8d1b42742bcfb9d9d31b.
+lexicon-schools.png: public/assets/images/brand/lexicon-schools-light.png (original full-colour identity).
+learning-together.webp: webhdp/asset-packs/pack-07.json, 30a510fc483988ee6ebd.webp (Hadapsar students reading outdoors).
+learning-in-action.webp: webhdp/asset-packs/pack-09.json, 3bb67089b2874c6947c7.webp (Hadapsar students discussing books).
+campus-wagholi.webp, campus-hadapsar.webp, campus-kalyani.webp: public/assets/images/campuses/campus-*-actual.webp.
+Existing campuses are not represented as licensed partner campuses. No image generation or recolouring of the brand asset.
