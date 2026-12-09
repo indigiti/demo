@@ -1,0 +1,130 @@
+{
+  "matrix": [
+    {
+      "title": "Site & campus planning",
+      "description": "Evaluate catchment, site constraints, phased infrastructure and functional campus brief.",
+      "deliverable": "Site feasibility brief and campus requirements register",
+      "owner": "Institution, qualified architects and advisers; agreed brand review if authorised",
+      "link": "infrastructure"
+    },
+    {
+      "title": "Academic programme",
+      "description": "Review grade-level curriculum planning, learning resources, assessment and educational quality.",
+      "deliverable": "Curriculum scope and academic implementation plan",
+      "owner": "School leadership; agreed academic provider if authorised",
+      "link": "academic-framework"
+    },
+    {
+      "title": "Leadership & teacher development",
+      "description": "Plan recruitment, induction, mentoring and continuing professional development.",
+      "deliverable": "Role matrix, staffing plan and training calendar",
+      "owner": "Institution and school leadership; agreed training provider if authorised",
+      "link": "school-leadership-recruitment"
+    },
+    {
+      "title": "STEM & specialist capabilities",
+      "description": "Explore ThinkerPlace and practical learning resources appropriate to the grades.",
+      "deliverable": "Activity scope, training, equipment and maintenance plan",
+      "owner": "School and authorised specialist provider; scope to be confirmed",
+      "link": "stem-education"
+    },
+    {
+      "title": "Admissions & brand communication",
+      "description": "Plan accurate parent communications, identity permissions and admissions processes.",
+      "deliverable": "Approved communications brief and enquiry workflow",
+      "owner": "Institution; licensor approval for permitted brand usage",
+      "link": "school-enrolment-forecast"
+    },
+    {
+      "title": "Digital systems",
+      "description": "Evaluate administration, learning technology, access control and privacy needs.",
+      "deliverable": "Technology requirements, access matrix and implementation plan",
+      "owner": "Institution and selected authorised providers",
+      "link": "lexicon-ecosystem"
+    },
+    {
+      "title": "Compliance & safeguarding",
+      "description": "Track recognition, affiliation, child safety and relevant local requirements independently.",
+      "deliverable": "Professional review and approvals register",
+      "owner": "Institution and competent authorities; not a licence approval",
+      "link": "eligibility"
+    },
+    {
+      "title": "Operational quality & continuity",
+      "description": "Plan operational standards, evidence reviews and corrective actions.",
+      "deliverable": "Quality review calendar and action register",
+      "owner": "Institution and any agreed reviewer",
+      "link": "school-quality-audits"
+    }
+  ],
+  "readiness": [
+    [
+      "Eligible governing entity",
+      "Identify proposed legal structure and authorised decision-makers.",
+      "Entity profile and professional eligibility review",
+      "eligibility"
+    ],
+    [
+      "Suitable site",
+      "Assess land status, permitted use, catchment and access.",
+      "Site profile, feasibility review and professional evidence",
+      "infrastructure"
+    ],
+    [
+      "Capital and funding",
+      "Separate site and development costs from operating reserves and any licensing charges.",
+      "Scope-based budget, funding plan and downside scenario",
+      "investment"
+    ],
+    [
+      "Educational readiness",
+      "Define opening grades, leadership, staffing and intended academic programme.",
+      "Grade plan, timetable and staffing plan",
+      "academic-framework"
+    ],
+    [
+      "Permissions and safety",
+      "Identify applicable recognition, board and local requirements.",
+      "Approvals register and professional safety review",
+      "cbse-affiliation-and-school-licensing"
+    ],
+    [
+      "Brand and agreement",
+      "Verify authority, rights, proposed services, fee schedule and renewal or exit.",
+      "Authorised agreement and governance review",
+      "school-licensing-agreement-checklist"
+    ]
+  ],
+  "stages": [
+    [
+      "Discovery",
+      "Understand the promoter, educational objectives and location.",
+      "Non-confidential project brief; identify the responsible institution.",
+      "apply"
+    ],
+    [
+      "Feasibility",
+      "Examine site, catchment, campus scope and funding.",
+      "Feasibility dossier and risk register; no territory allocation.",
+      "feasibility"
+    ],
+    [
+      "Due diligence & agreement",
+      "Review governance, applicable requirements, rights and service scope.",
+      "Authorised written agreement and independently verified conditions.",
+      "school-licensing-agreement-checklist"
+    ],
+    [
+      "Development & readiness",
+      "Coordinate infrastructure, academic preparation, staffing and communications.",
+      "Evidence-backed readiness review and applicable permissions.",
+      "school-opening-checklist"
+    ],
+    [
+      "Operation & continuous improvement",
+      "Review educational delivery, safety, operational readiness and agreed standards.",
+      "Review calendar, corrective actions and institutional accountability.",
+      "school-quality-audits"
+    ]
+  ]
+}
