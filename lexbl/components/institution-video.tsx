@@ -1,0 +1,7 @@
+'use client';
+import {useState} from 'react';
+import Link from 'next/link';
+import {Play,ExternalLink} from 'lucide-react';
+import {base} from '@/lib/site';
+import facts from '@/data/public-proposition.json';
+export default function InstitutionVideo({compact=false}:{compact?:boolean}){const [playing,setPlaying]=useState(false);const v=facts.video;return <section className={'pdf-video'+(compact?' pdf-video-compact':'')} aria-label={v.title} id="institution-video"><div className="pdf-video-frame">{playing?<iframe src={'https://www.youtube-nocookie.com/embed/'+v.id} title={v.title} allow="encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/>:<button type="button" className="pdf-video-trigger" onClick={()=>{setPlaying(true);window.dispatchEvent(new CustomEvent('lexbl-event',{detail:{name:'video_open'}}))}}><span className="pdf-play"><Play aria-hidden="true" fill="currentColor" size={24}/></span><strong>Load YouTube video</strong><small>Loads third-party content only after you choose to play.</small></button>}</div><div><div className="eyebrow"><span/> Group media</div><h2>{v.title}</h2><p>{v.description}</p><div className="resource-links"><a href={v.watchUrl} target="_blank" rel="noopener noreferrer" className="text-link">Watch on YouTube <ExternalLink size={15}/></a>{compact&&<Link href="/media-centre/" className="text-link">Media centre</Link>}</div></div></section>}

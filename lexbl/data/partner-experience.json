@@ -1,57 +1,57 @@
 {
   "matrix": [
     {
-      "title": "Site & campus planning",
-      "description": "Evaluate catchment, site constraints, phased infrastructure and functional campus brief.",
+      "title": "Site Selection & Infrastructure Planning",
+      "description": "Separately scoped service: Evaluate catchment, site constraints, phased infrastructure and functional campus brief.",
       "deliverable": "Site feasibility brief and campus requirements register",
       "owner": "Institution, qualified architects and advisers; agreed brand review if authorised",
       "link": "infrastructure"
     },
     {
-      "title": "Academic programme",
-      "description": "Review grade-level curriculum planning, learning resources, assessment and educational quality.",
+      "title": "Curriculum & Academic Development",
+      "description": "Separately scoped service: Review grade-level curriculum planning, learning resources, assessment and educational quality.",
       "deliverable": "Curriculum scope and academic implementation plan",
       "owner": "School leadership; agreed academic provider if authorised",
       "link": "academic-framework"
     },
     {
-      "title": "Leadership & teacher development",
-      "description": "Plan recruitment, induction, mentoring and continuing professional development.",
+      "title": "Recruitment, Training & Professional Development",
+      "description": "Separately scoped service: Plan recruitment, induction, mentoring and continuing professional development.",
       "deliverable": "Role matrix, staffing plan and training calendar",
       "owner": "Institution and school leadership; agreed training provider if authorised",
       "link": "school-leadership-recruitment"
     },
     {
-      "title": "STEM & specialist capabilities",
-      "description": "Explore ThinkerPlace and practical learning resources appropriate to the grades.",
+      "title": "Integrated ThinkerPlace STEM & Robotics",
+      "description": "Essential integrated ThinkerPlace capability; hardware, deployment, training and support follow a separate approved schedule.",
       "deliverable": "Activity scope, training, equipment and maintenance plan",
       "owner": "School and authorised specialist provider; scope to be confirmed",
       "link": "stem-education"
     },
     {
-      "title": "Admissions & brand communication",
-      "description": "Plan accurate parent communications, identity permissions and admissions processes.",
+      "title": "Admissions, Marketing & Brand Communication",
+      "description": "Separately scoped service: Plan accurate parent communications, identity permissions and admissions processes.",
       "deliverable": "Approved communications brief and enquiry workflow",
       "owner": "Institution; licensor approval for permitted brand usage",
       "link": "school-enrolment-forecast"
     },
     {
-      "title": "Digital systems",
-      "description": "Evaluate administration, learning technology, access control and privacy needs.",
+      "title": "School Technology & Digital Integration",
+      "description": "Separately scoped service: Evaluate administration, learning technology, access control and privacy needs.",
       "deliverable": "Technology requirements, access matrix and implementation plan",
       "owner": "Institution and selected authorised providers",
       "link": "lexicon-ecosystem"
     },
     {
-      "title": "Compliance & safeguarding",
-      "description": "Track recognition, affiliation, child safety and relevant local requirements independently.",
+      "title": "Regulatory Readiness & Child Safeguarding",
+      "description": "Separately scoped service: Track recognition, affiliation, child safety and relevant local requirements independently.",
       "deliverable": "Professional review and approvals register",
       "owner": "Institution and competent authorities; not a licence approval",
       "link": "eligibility"
     },
     {
-      "title": "Operational quality & continuity",
-      "description": "Plan operational standards, evidence reviews and corrective actions.",
+      "title": "School Operations & Quality Assurance",
+      "description": "Separately scoped service: Plan operational standards, evidence reviews and corrective actions.",
       "deliverable": "Quality review calendar and action register",
       "owner": "Institution and any agreed reviewer",
       "link": "school-quality-audits"
@@ -97,33 +97,45 @@
   ],
   "stages": [
     [
-      "Discovery",
-      "Understand the promoter, educational objectives and location.",
-      "Non-confidential project brief; identify the responsible institution.",
+      "Initial discussion",
+      "Promoter, vision and location.",
+      "Promoter brief",
       "apply"
     ],
     [
-      "Feasibility",
-      "Examine site, catchment, campus scope and funding.",
-      "Feasibility dossier and risk register; no territory allocation.",
-      "feasibility"
+      "Project evaluation",
+      "Catchment, feasibility, capital and eligibility.",
+      "Feasibility and site evidence",
+      "eligibility"
     ],
     [
-      "Due diligence & agreement",
-      "Review governance, applicable requirements, rights and service scope.",
-      "Authorised written agreement and independently verified conditions.",
+      "Due diligence",
+      "Responsibilities, funding and property readiness.",
+      "Verified project and legal documents",
       "school-licensing-agreement-checklist"
     ],
     [
-      "Development & readiness",
-      "Coordinate infrastructure, academic preparation, staffing and communications.",
-      "Evidence-backed readiness review and applicable permissions.",
+      "Agreement execution",
+      "Authorised documentation, terms and approvals.",
+      "Definitive agreement and schedules",
+      "school-licensing-agreement-checklist"
+    ],
+    [
+      "Institutional development",
+      "Campus, staffing and agreed services.",
+      "Campus and staffing plan",
+      "infrastructure"
+    ],
+    [
+      "Pre-opening readiness",
+      "Admissions, operations and statutory permissions.",
+      "Readiness and permissions register",
       "school-opening-checklist"
     ],
     [
-      "Operation & continuous improvement",
-      "Review educational delivery, safety, operational readiness and agreed standards.",
-      "Review calendar, corrective actions and institutional accountability.",
+      "Launch & quality review",
+      "Commence after applicable permissions and monitor standards.",
+      "Quality review and corrective action",
       "school-quality-audits"
     ]
   ]
