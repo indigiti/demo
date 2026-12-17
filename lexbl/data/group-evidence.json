@@ -1,0 +1,179 @@
+{
+  "sourceCommit": "459dc269b22c67c85be000c8fa0ad1ff4813b6d1",
+  "stageAssets": "https://stage.digiti.in/lexiconschoolgroup/assets/images/",
+  "leadership": [
+    {
+      "title": "Shri S. D. Sharma",
+      "stageUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-leader1.webp",
+      "officialUrl": "",
+      "source": "https://hadapsar.lexiconedu.in/leadership/"
+    },
+    {
+      "title": "Dr. Pankaj Sharma",
+      "stageUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-leader3.webp",
+      "officialUrl": "",
+      "source": "https://hadapsar.lexiconedu.in/leadership/"
+    },
+    {
+      "title": "Mrs. Monisha Sharma",
+      "stageUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-leader5.webp",
+      "officialUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/4-1.png",
+      "source": "https://hadapsar.lexiconedu.in/leadership/"
+    },
+    {
+      "title": "Mr. Neeraj Sharma",
+      "stageUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-leader4.webp",
+      "officialUrl": "",
+      "source": "https://hadapsar.lexiconedu.in/leadership/"
+    },
+    {
+      "title": "Mrs. Deepti Sharma",
+      "stageUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-leader6.webp",
+      "officialUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/5-1.png",
+      "source": "https://hadapsar.lexiconedu.in/leadership/"
+    },
+    {
+      "title": "Mrs. Anju Luthra",
+      "stageUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-leader7.webp",
+      "officialUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/Mrs.-Anju-Luthra.png",
+      "source": "https://hadapsar.lexiconedu.in/leadership/"
+    }
+  ],
+  "campuses": [
+    {
+      "location": "Wagholi",
+      "logoUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/brand/campuses/wagholi-light.png",
+      "affiliation": "1130282",
+      "udise": "27250508634",
+      "disclosure": "https://wagholi.lexiconedu.in/mandatory-disclosure/",
+      "grades": "Nursery – Grade XII",
+      "address": "Gat No. 726, Lexicon Estate, Pune–Nagar Road, Wagholi, Pune, Maharashtra 412207",
+      "facilities": [
+        {
+          "value": "3",
+          "label": "Science labs",
+          "detail": "Physics, Chemistry and Biology"
+        },
+        {
+          "value": "3",
+          "label": "ICT labs",
+          "detail": "Digital learning and technology"
+        },
+        {
+          "value": "ERP",
+          "label": "Parent communication",
+          "detail": "Progress, attendance and school updates"
+        }
+      ]
+    },
+    {
+      "location": "Kalyani Nagar",
+      "logoUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/brand/campuses/kalyani-nagar-light.png",
+      "affiliation": "1130609",
+      "udise": "27251500113",
+      "disclosure": "https://kalyaninagar.lexiconedu.in/mandatory-disclosure",
+      "grades": "Nursery – Grade XII",
+      "address": "S No. 212/1, Plot No. 59, Central Avenue, Kalyani Nagar, Pune, Maharashtra 411006",
+      "facilities": [
+        {
+          "value": "Smart",
+          "label": "Digital classrooms",
+          "detail": "Smart boards and technology-supported learning"
+        },
+        {
+          "value": "GPS",
+          "label": "Tracked transport",
+          "detail": "GPS-enabled buses with CCTV monitoring"
+        },
+        {
+          "value": "Safe",
+          "label": "Transport safeguards",
+          "detail": "Fire extinguishers, medical kits and lady attendants"
+        }
+      ]
+    },
+    {
+      "location": "Hadapsar",
+      "logoUrl": "https://stage.digiti.in/lexiconschoolgroup/assets/images/brand/campuses/hadapsar-light.png",
+      "affiliation": "1130583",
+      "udise": "27250501934",
+      "disclosure": "https://hadapsar.lexiconedu.in/mandatory-disclosure/",
+      "grades": "Nursery – Grade XII",
+      "address": "Survey No. 208, Pune–Saswad Road, next to SP Infocity, Satavwadi, Hadapsar, Phursungi, Pune, Maharashtra 412308",
+      "facilities": [
+        {
+          "value": "44",
+          "label": "Classrooms",
+          "detail": "Published in current mandatory disclosure"
+        },
+        {
+          "value": "7",
+          "label": "Laboratories",
+          "detail": "Including computer labs"
+        },
+        {
+          "value": "4,300",
+          "label": "Campus area",
+          "detail": "Square metres"
+        }
+      ]
+    }
+  ],
+  "recognition": [
+    {
+      "title": "Times School Survey 2024",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": ""
+    },
+    {
+      "title": "Money Smart School",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": ""
+    },
+    {
+      "title": "Maharashtra School Merit Awards: Leadership in Quality Management",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": ""
+    },
+    {
+      "title": "Forbes India- Great Places to Study",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": ""
+    },
+    {
+      "title": "BBC Knowledge Education Award",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": ""
+    },
+    {
+      "title": "International Dimension in Schools",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": ""
+    },
+    {
+      "title": "'Pride of Maharashtra’ awarded to Honorable Shri S. D. Sharma",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/Mr.-S.D.-Sharma.jpg"
+    },
+    {
+      "title": "AsiaOne Awards for ‘Asia’s Greatest Emerging Leader Award’",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/Mr.-Pankaj-Sharma.jpg"
+    },
+    {
+      "title": "Times ‘Men of The Year for Education’",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/WhatsApp-Image-2023-01-05-at-5.06.51-PM.jpeg"
+    },
+    {
+      "title": "Award for Excellence in Education awarded to Mrs Monisha Sharma",
+      "source": "https://hadapsar.lexiconedu.in/awards-and-recognition/",
+      "imageUrl": "https://hadapsar.lexiconedu.in/wp-content/uploads/sites/6/2025/09/Monisha-Sharma.jpg"
+    }
+  ],
+  "technology": {
+    "url": "https://stage.digiti.in/lexiconschoolgroup/assets/images/about/about-educator2.webp",
+    "alt": "Technology in classrooms — existing Lexicon Schools",
+    "source": "https://stage.digiti.in/lexiconschoolgroup/about"
+  }
+}
