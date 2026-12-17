@@ -30,6 +30,30 @@
       "format": "English and Marathi print, ePaper and digital banners",
       "owner": "Publisher and communications",
       "cadence": "Approved inventory only"
+    },
+    {
+      "channel": "Google / Bing organic",
+      "format": "Approved landing pages, educational guides, canonical and sitemap",
+      "owner": "Website & SEO team",
+      "cadence": "After approval"
+    },
+    {
+      "channel": "WhatsApp Business",
+      "format": "Approved brochure, relevant film and partnership link",
+      "owner": "Partnership team",
+      "cadence": "After approval"
+    },
+    {
+      "channel": "Google Business Profile",
+      "format": "Eligible campus updates only; no fake locations",
+      "owner": "Campus communications",
+      "cadence": "After approval"
+    },
+    {
+      "channel": "X / Threads",
+      "format": "Institutional announcements and educational insights",
+      "owner": "Communications",
+      "cadence": "After approval"
     }
   ],
   "directories": [
@@ -61,9 +85,9 @@
   ],
   "creative": {
     "en": {
-      "headline": "Build your own K–12 institution",
-      "body": "Explore a proposed Lexicon Brand Licensing partnership.",
-      "cta": "Explore partnership"
+      "headline": "Build your own school. Build on an established education identity.",
+      "body": "Your ownership. Independent operations. Explore institutional K–12 brand licensing with The Lexicon Schools.",
+      "cta": "Become an Institutional Partner"
     },
     "mr": {
       "headline": "आपली स्वतःची शाळा उभारण्याची संधी",
@@ -72,5 +96,18 @@
       "status": "Draft translation; professional localisation and approval required"
     }
   },
-  "notes": "No price, publisher masthead, guaranteed availability or paid placement assumed."
+  "notes": "No price, publisher masthead, guaranteed availability or paid placement assumed.",
+  "video": {
+    "id": "dO7F0lDiPJs",
+    "status": "Subject and rights review pending; not a confirmed K–12 film",
+    "formats": [
+      "Full film on YouTube",
+      "LinkedIn 60–90s",
+      "Instagram/Facebook Reels 15–30s",
+      "YouTube Shorts",
+      "WhatsApp short introduction",
+      "English and Marathi captions"
+    ],
+    "approval": "Original source, editing rights and channel permissions required before publication"
+  }
 }
