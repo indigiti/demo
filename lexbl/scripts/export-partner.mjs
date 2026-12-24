@@ -1,0 +1,14 @@
+import {mkdirSync,copyFileSync,readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {Script} from 'node:vm';
+const source='partner-with-us/index.html';
+const dest='out/partner-with-us/index.html';
+const html=readFileSync(source,'utf8');
+assert.match(html,/<h1[ >]/i);
+assert.match(html,/noindex,nofollow/);
+assert.match(html,/No live enquiry submission/);
+for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Script(match[1]);
+mkdirSync('out/partner-with-us',{recursive:true});
+copyFileSync(source,dest);
+assert.equal(readFileSync(dest,'utf8'),html);
+console.log('Verified standalone partner-with-us export');
