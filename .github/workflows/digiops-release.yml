@@ -117,6 +117,7 @@ jobs:
           test -s release/public/lexbl/index.html
           test -s release/public/lexbl/apply/index.html
           test -s release/public/lexbl/readiness/index.html
+          test -s release/public/lexbl/partner-with-us/index.html
           python3 - <<'PY'
           from pathlib import Path
           import json
@@ -159,7 +160,7 @@ jobs:
           import json, urllib.request
           from pathlib import Path
           pages = json.loads(Path('lexbl/data/content.json').read_text())
-          for route in ['', 'apply/', 'readiness/', 'feasibility/', 'brochure/', 'campus-visit/', 'confidential-discussion/', 'workspace/'] + [p['slug']+'/' for p in pages]:
+          for route in ['', 'apply/', 'readiness/', 'feasibility/', 'brochure/', 'campus-visit/', 'confidential-discussion/', 'workspace/', 'partner-with-us/'] + [p['slug']+'/' for p in pages]:
               url = 'http://127.0.0.1:8765/demo/lexbl/'+route
               with urllib.request.urlopen(url) as response:
                   html = response.read().decode()
